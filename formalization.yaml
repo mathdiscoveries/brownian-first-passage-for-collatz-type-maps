@@ -1,0 +1,624 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Brownian first passage for Collatz-type maps"
+  description: "For coprime p, q ≥ 2 and a Collatz-type map with branches (q^(d_j) n + r_j)/p and non-constant nonnegative integer exponents, with integer offsets giving positive integral images on each positive residue-class input, the drift v = log p − μ log q is never 0. The theorem states that v > 0 holds exactly when the q-adic offset series has an absolutely continuous law, when joint marked digit erasure satisfies (iii) at every polynomial order, and when first-passage times admit the quantitative Brownian coupling (iv) for every B > 0. When v > 0 it also gives the clock coefficients, entrance laws, a logarithmic deadline and conditional path limits. The library proves all 18 compared statements, including singularity for negative drift. For positive drift it couples the clock and overlapping word counts with a Brownian motion independent of a limiting landing variable at the moving floor. Generated and checked by AI systems. No human mathematician has yet refereed the proof. The companion result is at https://mathdiscoveries.org/results/brownian-first-passage-for-collatz-type-maps"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.PR", "math.DS"]
+  msc2020: ["11B83", "60F17", "60J65"]
+
+sources:
+  - title: "Brownian first passage for Collatz-type maps"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25798824"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25798824"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion page with the theorem and its written proof (22 lemmas). The library formalizes the theorem in full. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/brownian-first-passage-for-collatz-type-maps."
+  - title: "Lean formalization of Brownian motion and stochastic integrals"
+    authors: ["Rémy Degenne", "Markus Himmel"]
+    id: "https://github.com/RemyDegenne/brownian-motion"
+    type: other
+    location: "https://github.com/RemyDegenne/brownian-motion"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The selected files provide the continuity argument for Table.standard_brownian_exists."
+  - title: "Lean formalization of the Kolmogorov extension theorem"
+    authors: ["Rémy Degenne", "Peter Pfaffelhuber"]
+    id: "https://github.com/RemyDegenne/kolmogorov_extension4"
+    type: other
+    location: "https://github.com/RemyDegenne/kolmogorov_extension4"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "MeasureTheory.isProjectiveLimit_projectiveLimit constructs the measure used in Table.standard_brownian_exists."
+  - title: "Formalization of Brownian motion in Lean"
+    authors: ["Rémy Degenne", "David Ledvinka", "Etienne Marion", "Peter Pfaffelhuber"]
+    id: "https://arxiv.org/abs/2511.20118"
+    type: paper
+    location: "https://arxiv.org/abs/2511.20118"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Table.standard_brownian_exists uses the projective limit and continuous modification construction."
+  - title: "High-Dimensional Probability: An Introduction with Applications in Data Science"
+    authors: ["Roman Vershynin"]
+    id: "doi:10.1017/9781108231596"
+    type: book
+    location: "https://doi.org/10.1017/9781108231596"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Theorem 2.2.6 states Hoeffding's inequality for sums of bounded independent random variables (used in Lemma 2(a) of sources/proof.md, and via Mathlib in Table.letters_sum_ge_le, Table.letters_sum_le_le and Table.letters_expSum_dev_le); the book also gives background on the chaining estimates in BrownianMotion.Continuity.Chaining."
+  - title: "Upper and Lower Bounds for Stochastic Processes"
+    authors: ["Michel Talagrand"]
+    id: "Springer (2014)"
+    type: book
+    location: "Springer (2014)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Background on chaining for BrownianMotion.Continuity.Chaining."
+  - title: "Matveev's theorem in Lean 4: a formalization of Matveev's lower bound for linear forms in logarithms"
+    authors: ["Javier Cobos del Álamo","The lean-matveev-theorem contributors"]
+    id: "https://github.com/jcobosmeta/lean-matveev-theorem"
+    type: other
+    location: "https://github.com/jcobosmeta/lean-matveev-theorem"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The port of Matveev.bakerWustholz and its dependencies comes from commit f01066a577bb91287ca1b2005abcf399ddfd05b8. In Lean, Table.log_form_bound specializes Matveev.bakerWustholz to bound |t log p − s log q| from below for phase averaging. Lemma 11 of sources/proof.md obtains its bound from Baker and Wüstholz (1993) via (E2)."
+  - title: "An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "doi:10.1070/IM2000v064n06ABEH000314"
+    type: paper
+    location: "https://doi.org/10.1070/IM2000v064n06ABEH000314"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev.matveev_thm22 proves Theorem 2.2 under two additional restrictions: A_j ≥ 0.16 for every j, and real logarithms when the embedded field lies in ℝ. Theorem 2.2 itself allows any nonzero values of the logarithms. For some r ≥ 1 it takes the first r of them to be linearly independent over the integers, and it asks for A_j ≥ 0.16 only for j > r, and for j = n when b_n = 0. If r = n and b_n ≠ 0, it asks for this at no index. In Lean, B is any number at least the weighted B of (1.3), with a chosen index j₀ in place of n: B ≥ 1 and |b_j| A_j ≤ B A_{j₀} for every j. Matveev.bakerWustholz uses this case, after a reduction that makes the logarithms real when the embedded field lies in ℝ. The port also takes supporting estimates from Part II. In particular, Lemma 8.1, equation 8.2, gives the bound on common denominators of Hasse derivatives at integers from Matveev’s 1993 paper on generalized binomial polynomials. Matveev/AuxSystem.lean uses this bound through Matveev.matveev_lemma81. In §5, the discussion of Proposition 5.2 credits Corollary 4 of Matveev’s 1996 paper on small logarithmic height with a sharper estimate for one logarithm. Lemma 14.1 quotes the field discriminant bound from Part I, Lemma 6.2, and records Yu’s attribution to Masser’s letter to Wüstholz. Proposition 19.1 quotes Wüstholz’s Theorem 1.1, from which Matveev derives the arithmetic zero estimate in Proposition 19.2. Lemmas 4.3 and 13.1 give the integer relation and weighted Siegel bounds from Matveev’s 1993 paper on linear and multiplicative relations, with a correction to the latter."
+  - title: "An explicit lower bound for a homogeneous rational linear form in logarithms of algebraic numbers"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "doi:10.1070/IM1998v062n04ABEH000190"
+    type: paper
+    location: "https://doi.org/10.1070/IM1998v062n04ABEH000190"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev.matveev1_lemma51 proves the lower bound for the volume of a truncated box from Part I, Lemma 5.1, as quoted in Eugene Mikhailovich Matveev (Part II, 2000), §10; the port uses this estimate in both the index and the multipower bounds. Matveev.masser_discr proves the field discriminant bound from Part I, Lemma 6.2, as quoted in Eugene Mikhailovich Matveev (Part II, 2000), Lemma 14.1 (p. 155 of the Russian edition). Matveev.lemma161_small_circle in Matveev/Cited/Interpolation.lean proves by a different argument the case T = 0 of the small-circle estimate from Part I, Lemma 9.1, as quoted in Eugene Mikhailovich Matveev (Part II, 2000), Lemma 16.1, (16.3). Raising this case to the power T + 1 gives (16.3). The 1998 original was not read for this package. The authors of the port did open it later: the module headers of Matveev/Cited/Matveev1Lemma51.lean and Matveev/Cited/Masser.lean record that the statements were checked against Part I, p. 738 (Lemma 5.1) and p. 741 (Lemma 6.2)."
+  - title: "On linear and multiplicative relations"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "doi:10.1070/SM1994v078n02ABEH003477"
+    type: paper
+    location: "https://doi.org/10.1070/SM1994v078n02ABEH003477"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "In the Russian original (Mat. Sb. 184, no. 4, 1993), Theorem 2 (p. 26) bounds integer relations between vectors and Theorem 3 (p. 30) gives a weighted Siegel lemma. The port took the statements from Matveev's Part II (Russian edition, Izv. RAN Ser. Mat. 64, no. 6, 2000), pp. 131–132 and 154, respectively. Matveev/Cited/MatveevSiegel.lean records that the earlier paper was then unavailable. The later comparison in the upstream docs/blueprint/remaining.md reports agreement with the English translation (1994, Theorems 2 and 3 on pp. 413 and 417) on the integer relation bound (4.1) and the weighted lemma for arbitrary rank. It does not compare the final constants explicitly. In the Russian original Theorem 3 includes a factor of 0.5 for n ≥ 4. Part II drops this factor in (13.2) and explains the correction on p. 155. Matveev.matveev_lemma131 in Matveev/Cited/MatveevSiegel.lean proves the corrected bound (13.2) for restricted weights only, with one positive weight per unknown, the same at all infinite places and trivial at the finite places. Matveev.matveev_small_relations proves the last bound of (21.5) of Part II, for nonzero logarithms and every rank r < n. Part II derives (21.5) from its bounds for integer relations and heights. The sharper first bound of (21.5) is not proved here. Both Lean proofs use their own arguments and assume neither Theorem 2 nor Theorem 3."
+  - title: "On the successive minima of the extended logarithmic height of algebraic numbers"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "doi:10.1070/SM1999v190n03ABEH000394"
+    type: paper
+    location: "https://doi.org/10.1070/SM1999v190n03ABEH000394"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "This paper gives a lower bound for products of extended heights of independent vectors. Matveev.matveev_prop51_index proves the form (5.1) in Matveev’s Part II (2000) for logarithms linearly independent over the integers. For at least two logarithms, the proof uses the method of this paper, including the interpolation determinant (Matveev.InterpDet.interp_det), with different parameters. Part II quotes Theorem 6.2 of this paper as Proposition 5.1 and derives (5.1) from it for n ≥ 2. That theorem is not proved here. For one logarithm, Matveev.IndexBound.index_one instead applies (5.3) of Part II to a nonzero logarithm of a fractional power."
+  - title: "A relationship between the Mahler measure and the discriminant of algebraic numbers"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "doi:10.1007/BF02308541"
+    type: paper
+    location: "https://doi.org/10.1007/BF02308541"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev.MahlerDet.discr_sq_mul_le is the one-prime case of this paper’s inequality between the Mahler measure and the discriminant. It is stated with the discriminant of the field in place of that of the algebraic integer, and for a prime greater than the degree plus one. It is used in degree 5 and higher for Matveev.MahlerBound.one_div_max_le, the lower bound for one logarithm."
+  - title: "On algebraic numbers of small logarithmic height"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "Moscow University Press (1996), 90–98"
+    type: paper
+    location: "https://www.mathnet.ru/eng/im314"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The comparison for one logarithm, as quoted in Eugene Mikhailovich Matveev (Part II, 2000), §5, Proposition 5.2 and equation 5.3 (pp. 136–137 of the Russian edition), credits Corollary 4 of this 1996 paper with a sharper estimate. For degree d > 1, (5.3) is a weaker consequence of Proposition 5.2. Matveev.matveev_53 applies Matveev.MahlerBound.one_div_max_le, which proves (5.3) independently for a nonzero logarithm, including the case d = 1. The 1996 original was not read."
+  - title: "On the arithmetic properties of the values of generalized binomial polynomials"
+    authors: ["Eugene Mikhailovich Matveev"]
+    id: "doi:10.1007/BF01210422"
+    type: paper
+    location: "https://doi.org/10.1007/BF01210422"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev.matveev_lemma81 in Matveev/Cited/MatveevLemma81.lean proves the bound for the common denominator of the Hasse derivatives of generalized binomial polynomials at the integers as quoted in Eugene Mikhailovich Matveev (Part II, 2000), Lemma 8.1, equation 8.2. The 1993 original was not read. Part II takes the bound from this paper without a theorem number recorded here. The Lean proof clears the denominators with a power of the least common multiple of 1, …, H and bounds this multiple by Matveev.rosser_schoenfeld_psi."
+  - title: "Classical and modular approaches to exponential Diophantine equations I. Fibonacci and Lucas perfect powers"
+    authors: ["Yann Bugeaud","Maurice Mignotte","Samir Siksek"]
+    id: "doi:10.4007/annals.2006.163.969"
+    type: paper
+    location: "https://doi.org/10.4007/annals.2006.163.969"
+    relationship: formalizes
+    author_endorsement: n/a
+    note: "This paper states the multiplicative form of Matveev's bound. Matveev.StatementCheck.bms proves its general case and Matveev.StatementCheck.bms_real its real case, each as this paper states it. The proof of Matveev's theorem does not use them. Also arXiv:math/0403046."
+  - title: "Transcendental Number Theory"
+    authors: ["Alan Baker"]
+    id: "doi:10.1017/CBO9780511565977"
+    type: book
+    location: "https://doi.org/10.1017/CBO9780511565977"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The port includes three estimates adapted from this book as formalized results: Matveev.exists_pow_mul_binomDelta_eq and Matveev.norm_binomDelta_le for its binomial polynomials, and Matveev.norm_le_of_approx_zeros, a Schwarz lemma with approximate zeros. The proof of Matveev's theorem does not use these three. Its binomial polynomials are those of Matveev's Part II (Matveev.genBinom), and its extrapolation step (Matveev.extrap_bound) uses Matveev.interp_bound, a bound from the interpolation identity (16.1) of Part II that is proved with a residue theorem; that proof takes Taylor-polynomial lemmas from the file of the approximate Schwarz lemma (Matveev/ApproxSchwarz.lean)."
+  - title: "A new approach to Baker's theorem on linear forms in logarithms III"
+    authors: ["Gisbert Wüstholz"]
+    id: "1988, cited as [19] in Matveev, Part II"
+    type: paper
+    location: "https://www.mathnet.ru/eng/im314"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev derives the arithmetic zero estimate in Proposition 19.2 of Part II from Wüstholz’s Theorem 1.1 as quoted in Eugene Mikhailovich Matveev, §19, Proposition 19.1 (Part II, 2000, pp. 166–167 of the Russian edition). The original paper by Wüstholz was not read. The link leads to the publisher’s page for Part II. In Lean, Matveev.matveev_prop192 proves Proposition 19.2 separately via Matveev.Zero.prop192 and Matveev.Zero.main without assuming Proposition 19.1."
+  - title: "The integral of a symmetric unimodal function over a symmetric convex set and some probability inequalities"
+    authors: ["Theodore Wilbur Anderson"]
+    id: "Proc. Amer. Math. Soc. 6 (1955), 170–176"
+    type: paper
+    location: "Proc. Amer. Math. Soc. 6 (1955), 170–176"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Matveev.SectionVolume.volume_mono_ray proves a case of Anderson's inequality, with a box in place of a general symmetric convex body, by integrating out one coordinate at a time. It is used for the truncated-box volume estimate in the Matveev port."
+  - title: "An introduction to the geometry of numbers"
+    authors: ["John William Scott Cassels"]
+    id: "doi:10.1007/978-3-642-62035-5"
+    type: book
+    location: "https://doi.org/10.1007/978-3-642-62035-5"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Blichfeldt's theorem, cited in Matveev's Part II, gives a translate of a lattice of covolume d with at least vol(S)/d points in a bounded measurable set S. Matveev.blichfeldt_count proves it for lattices that contain ℤⁿ with finite index, with ≥ where Part II has >. For Minkowski's second theorem, Part II refers to the chapter of this book on successive minima, which the port's authors did not have. Matveev.SuccMinima.exists_minima proves a packing form of that theorem by a variant of the classical argument. The imported proof of Matveev's theorem uses both."
+  - title: "Algebra"
+    authors: ["Serge Lang"]
+    id: "doi:10.1007/978-1-4613-0041-0"
+    type: book
+    location: "https://doi.org/10.1007/978-1-4613-0041-0"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Kummer theory gives the degree of a field extension by a group of radicals. Matveev.kummer_sqrt_indep proves a consequence for square roots in characteristic zero: nonzero square roots of elements of a field K, none of which is a K-multiple of another, are linearly independent over K. The imported proof of Matveev's theorem uses it in steps (18.3)–(18.4) of Part II."
+  - title: "Approximate formulas for some functions of prime numbers"
+    authors: ["John Barkley Rosser","Lowell Schoenfeld"]
+    id: "doi:10.1215/ijm/1255631807"
+    type: paper
+    location: "https://doi.org/10.1215/ijm/1255631807"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The authors prove ψ(x) < 1.03883 x for x > 0, where ψ is the Chebyshev function. Matveev.rosser_schoenfeld_psi proves the weaker bound ψ(n) ≤ 1.03883 n at the natural numbers n, by a finite kernel computation and Chebyshev's method with the weights of IEANTN. Matveev.matveev_lemma81 in Matveev/Cited/MatveevLemma81.lean uses it for the denominator bound (8.2) in Matveev's Part II."
+  - title: "A remark on Stirling's formula"
+    authors: ["Herbert Robbins"]
+    id: "doi:10.2307/2308012"
+    type: paper
+    location: "https://doi.org/10.2307/2308012"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev.SmallCircle.robbins proves the inequality (x + 1/2) log(1 + 1/x) ≤ 1 + 1/(12x(x + 1)) for real x > 0, which the port calls Robbins' bound. The port uses it at half-integers x, in the diagonal step of the induction for Matveev.SmallCircle.G_le. That product inequality serves the proof of (16.3) in Matveev's Part II."
+  - title: "On Siegel's lemma"
+    authors: ["Enrico Bombieri","Jeffrey D. Vaaler"]
+    id: "doi:10.1007/BF01393823"
+    type: paper
+    location: "https://doi.org/10.1007/BF01393823"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Theorem 9 (p. 27) bounds the product of the heights of N − M linearly independent integral solutions of a full-rank M × N homogeneous linear system (M < N) over a number field in terms of its degree, discriminant, number of complex places and matrix height (bounded by the product of row heights via (2.6)). Matveev.SiegelBV.exists_solution and Matveev.matveev_lemma131 in Matveev/Cited/MatveevSiegel.lean prove a variant for one nonzero solution, with one positive weight per unknown and Euclidean norms at the infinite places, by an argument of their own from Minkowski's theorem on linear forms."
+  - title: "IEANTN, RosserSchoenfeld1962.v1"
+    authors: ["Akula","PNT+ contributors"]
+    id: "https://github.com/teorth/IEANTN"
+    type: other
+    location: "https://github.com/teorth/IEANTN"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Matveev/RS12Weights.lean takes its list of weights from commit 6664139ccebea21ecdb9bd94539fc75d77564794, split by sign. Matveev.rosser_schoenfeld_psi follows the proof strategy of this source for the bound ψ(n) ≤ 1.03883 n; the Lean proofs in the port were written independently. The source is a port by Akula of hakonlonmo's fork of PrimeNumberTheoremAnd, where the bound was first proved in Lean."
+  - title: "Lean Eval, bakerWustholz_linearForms_logs"
+    authors: ["Ralf Stephan"]
+    id: "https://github.com/leanprover/lean-eval"
+    type: other
+    location: "https://github.com/leanprover/lean-eval"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The statement and height convention of Matveev.bakerWustholz come from this benchmark."
+  - title: "The Tau Ceti roadmap"
+    authors: ["Tau Ceti Project contributors"]
+    id: "https://github.com/TauCetiProject/TauCetiRoadmap"
+    type: other
+    location: "https://github.com/TauCetiProject/TauCetiRoadmap"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The roadmap supplies the statement of Matveev.matveev_additive, the additive bound of Matveev's Part II with B = max |b_j|. Part II states it with a weighted B, which is at most this one when Aₙ is the largest A_j, and allows max |b_j| in its place. The form with the weighted B is not proved here. The port includes it as a further result. The proof of Matveev.bakerWustholz does not use it."
+  - title: "Logarithmic forms and group varieties"
+    authors:
+      - "Alan Baker"
+      - "Gisbert Wüstholz"
+    id: "doi:10.1515/crll.1993.442.19"
+    type: paper
+    location: "https://doi.org/10.1515/crll.1993.442.19"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The written proof uses this paper's lower bound for a linear form in logarithms, for two logarithms of integers, as (E2) in Lemma 11 of sources/proof.md on phase averaging. In Lean, Table.log_form_bound specializes Matveev.bakerWustholz, which derives the bound by a different proof via Matveev’s lower bound in the case where every A_j ≥ 0.16 and the logarithms are real when the embedded field lies in ℝ (Matveev.matveev_thm22). Also Zbl 0788.11026."
+  - title: "Stochastic Models for the 3x+1 and 5x+1 Problems"
+    authors:
+      - "Alex V. Kontorovich"
+      - "Jeffrey C. Lagarias"
+    id: "arXiv:0910.1944"
+    type: paper
+    location: "https://arxiv.org/abs/0910.1944"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey of stochastic models for the 3x+1 and 5x+1 problems; its geometric law (5.9) gives the Gaussian increments of Kontorovich and Sinai for the accelerated 3x+1 map in relative natural density, each divided by the square root of the length of its time interval. Theorem 5.5 as printed takes differences of the quantities (5.10), which are divided by the square root of the running time, and these differences are not independent in the limit. The library does not use it."
+  - title: "Almost all orbits of the Collatz map attain almost bounded values"
+    authors:
+      - "Terence Tao"
+    id: "arXiv:1909.03562"
+    type: paper
+    location: "https://arxiv.org/abs/1909.03562"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Tao's fine-scale mixing estimate (Proposition 1.14) gives absolute continuity (ii) for the classical table p = 2, q = 3, d = (0, 1), r = (0, 1). The prior work section of the companion paper groups letters through each nonzero letter and passes from a uniform total variation bound on finite quotients to the same bound on ℤ₃. Table.drift_pos_iff_absolutelyContinuous extends this conclusion to every admissible table of positive drift by another proof, through marked digit erasure. The phase estimate follows Section 7 of Tao. The proof partitions the bad pairs into disjoint triangles as in Lemma 7.4 and counts the good starts of a random walk (Table.badPair, Table.badPair_iff_exists_badN). Here the phase comes from two switched blocks of digits. The comparison by grouping letters is not formalized. Also doi:10.1017/fmp.2022.8."
+  - title: "Generalized Collatz Maps with Almost Bounded Orbits"
+    authors:
+      - "Felipe Gonçalves"
+      - "Rachel Greenfeld"
+      - "Jose Madrid"
+    id: "arXiv:2111.06170"
+    type: paper
+    location: "https://arxiv.org/abs/2111.06170"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "For q > p and gcd(q, r(1), ..., r(p−1)) = 1, the prior work section of the companion paper applies their mixing estimate (Proposition 4.1) on finite quotients after grouping letters through each nonzero letter. This gives absolute continuity (ii) for the admissible one-multiplier tables with d_0 = r_0 = 0, d_j = 1 for j ≠ 0 and q < p^(p/(p−1)), the positive drift range. This excludes the 5x+1 table. For q > p and gcd > 1, their Section 2.2 scaling reduction transfers (ii) to the original table. For p > q they prove Theorem 1.3 directly in Section 2.2 without Proposition 4.1. Table.drift_pos_iff_absolutelyContinuous extends this conclusion to every admissible table of positive drift by another proof, through marked digit erasure. Its phase estimate follows Tao’s triangle method, as theirs does. Their Theorem 1.9 gives a general form of the random walk argument. The library does not use it. The comparison by grouping letters is not formalized."
+  - title: "Almost-Boundedness of Collatz-Type Maps on Number Rings via Archimedean Methods"
+    authors:
+      - "Maxwell Siegel"
+      - "Rory O'Dwyer"
+    id: "arXiv:2609.33018"
+    type: paper
+    location: "https://arxiv.org/abs/2609.33018"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Logarithmic-density almost boundedness for Collatz-type maps on rings of integers under a contraction condition. The library does not use it."
+  - title: "Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps"
+    authors:
+      - "Aleksandar Petojević"
+      - "Shunya Tamura"
+    id: "arXiv:2611.39424"
+    type: paper
+    location: "https://arxiv.org/abs/2611.39424"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Coalescence and density transfer for the maps of Gonçalves, Greenfeld and Madrid. The library does not use it."
+  - title: "Absolute continuity for random iterated function systems with overlaps"
+    authors:
+      - "Yuval Peres"
+      - "Károly Simon"
+      - "Boris Solomyak"
+    id: "arXiv:math/0502200"
+    type: paper
+    location: "https://arxiv.org/abs/math/0502200"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 2.1 concerns finitely many real maps x ↦ d_i + λ_i Y x, i = 1, …, m, with λ_i > 0, applied in the order of a stationary ergodic process of entropy h, with independent and identically distributed errors Y > 0 that are independent of the process and have a density at most C/x. The Lyapunov exponent χ = E log(λY) is negative, and either the d_i are distinct or they all equal one d ≠ 0 and the λ_i are distinct. Then for almost every sequence of errors the conditional measure is absolutely continuous if h > |χ| and has dimension h/|χ| if h ≤ |χ|, so it is singular if h < |χ|. The q-adic series here has no such errors. The library does not use it."
+  - title: "Structure Theorem for (d,g,h)-Maps"
+    authors:
+      - "Alex V. Kontorovich"
+      - "Yakov G. Sinai"
+    id: "arXiv:math/0601622"
+    type: paper
+    location: "https://arxiv.org/abs/math/0601622"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 3.2, with the geometric law (3.4), gives independent Gaussian limits for log-orbit increments of (d,g,h)-maps, each divided by the square root of the length of its time interval, with the density limit taken before the number of steps grows. The printed formula has the total number m of steps in place of that length. The library's clock coupling is a different statement and does not use it."
+  - title: "A generalization of Hasse's generalization of the Syracuse algorithm"
+    authors:
+      - "K. Matthews"
+      - "A. Watts"
+    id: "doi:10.4064/aa-43-2-167-175"
+    type: paper
+    location: "https://doi.org/10.4064/aa-43-2-167-175"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Generalized Syracuse maps studied through divisor-adic dynamics. The library does not use it."
+  - title: "A Markov approach to the generalized Syracuse algorithm"
+    authors:
+      - "K. Matthews"
+      - "A. Watts"
+    id: "doi:10.4064/aa-45-1-29-42"
+    type: paper
+    location: "https://doi.org/10.4064/aa-45-1-29-42"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Residue Markov chains for generalized Syracuse maps. The library does not use it."
+  - title: "Letter to Gisbert Wüstholz (1990)"
+    authors:
+      - "David William Masser"
+    type: other
+    location: "https://www.mathnet.ru/eng/im314"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Matveev.masser_discr proves the field discriminant estimate as quoted in Eugene Mikhailovich Matveev (Part II, 2000), Lemma 14.1 (p. 155 of the Russian edition). There Matveev quotes Part I (1998), Lemma 6.2, and reports that Yu cites Masser’s letter to Wüstholz of 8 December 1990 for the same estimate. The letter was not read. The attribution comes from Part II. The Lean proof was worked out separately before the authors read Part I. They record in Matveev/DiscHeight.lean that Part I has essentially the same proof."
+  - title: "The 3x+1 problem and its generalizations"
+    authors:
+      - "Jeffrey C. Lagarias"
+    id: "doi:10.1080/00029890.1985.11971528"
+    type: paper
+    location: "https://doi.org/10.1080/00029890.1985.11971528"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey of the 3x+1 problem and of the generalized maps that the tables of this library cover. The library does not use it."
+  - title: "Probability inequalities for sums of bounded random variables"
+    authors:
+      - "Wassily Hoeffding"
+    id: "doi:10.1080/01621459.1963.10500830"
+    type: paper
+    location: "https://doi.org/10.1080/01621459.1963.10500830"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "The written proof uses Hoeffding's inequality for sums of bounded independent random variables (Lemma 2(a) of sources/proof.md), as quoted in Roman Vershynin, Theorem 2.2.6, for the exponent sums S_n and window sums. The original paper was not read. The Lean proof applies Mathlib's form of this inequality to bounded functions of the letters and the deviations of S_n (Table.letters_sum_ge_le, Table.letters_sum_le_le, Table.letters_expSum_dev_le), and it bounds the window sums from Mathlib's sub-Gaussian estimate for bounded variables, applied to disjoint windows (Table.Yvec_mgf, Table.Yvec_sum_coordinate_tail, Table.Yvec_sum_tail); the almost sure limit S_n/n → μ (Table.expSum_div_tendsto_ae) comes from the strong law of large numbers instead, and with it the divergence of S_n (Table.expSum_tendsto_ae), the linear lower bound on S_n in Table.offsetLaw_mutuallySingular_of_drift_neg, and the weak-law tail in Table.tendsto_letters_expSum_lt."
+  - title: "The existence of probability measures with given marginals"
+    authors:
+      - "Volker Strassen"
+    id: "doi:10.1214/aoms/1177700153"
+    type: paper
+    location: "https://doi.org/10.1214/aoms/1177700153"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "The written proof uses Strassen's coupling theorem (E3) in Lemma 16(b) of sources/proof.md, as quoted in Ali Khezeli, Corollary 2.2 (with (2.2) for the Prokhorov distance), to couple entrance laws and normalized vectors. The original paper was not read. The Lean proof proves this coupling step by an argument of its own via finite convex separation instead of Strassen's theorem (Table.finite_transport, Table.shell_transport)."
+  - title: "Metrization of the Gromov-Hausdorff (-Prokhorov) Topology for Boundedly-Compact Metric Spaces"
+    authors:
+      - "Ali Khezeli"
+    id: "arXiv:1901.06544"
+    type: paper
+    location: "https://arxiv.org/abs/1901.06544"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Corollary 2.2 (with (2.2) for the Prokhorov distance on a complete separable metric space) quotes Strassen's coupling theorem, which the written proof uses as (E3) in Lemma 16(b) of sources/proof.md; the Lean proof proves this coupling step by finite convex separation instead (Table.finite_transport, Table.shell_transport). Also doi:10.1016/j.spa.2019.11.001."
+  - title: "Processus Stochastiques et Mouvement Brownien"
+    authors:
+      - "Paul Lévy"
+    id: "Gauthier-Villars, Paris (1965)"
+    type: book
+    location: "https://books.google.com/books/about/Processus_stochastiques_et_mouvement_bro.html?id=3xXvAAAAMAAJ"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "The written proof uses Lévy's midpoint construction of Brownian motion (E4) in Lemma 19 of sources/proof.md to interpolate prescribed independent Gaussian increments on a partition, as quoted in Denis S. Grebenkov, Dmitry Beliaev and Peter W. Jones, Section II (pp. 3–4) and the appendix (pp. 15–16). The original book was not read. Only its bibliographic details were checked in Google Books. The construction was read in the article by Grebenkov, Beliaev and Jones. The Lean proof replaces this step by an argument of its own: Table.standard_brownian_exists obtains a scalar Brownian motion from the ported developments listed above, Table.motion_exists builds a vector motion with positive semidefinite covariance from independent copies, and Table.MotionData.join concatenates independent segments."
+  - title: "A Multiscale Guide to Brownian Motion"
+    authors:
+      - "Denis S. Grebenkov"
+      - "Dmitry Beliaev"
+      - "Peter W. Jones"
+    id: "arXiv:1505.04525"
+    type: paper
+    location: "https://arxiv.org/abs/1505.04525"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Section II (pp. 3–4) and the appendix (pp. 15–16) present Paul Lévy's dyadic midpoint construction of standard Brownian motion on [0, 1] (citing Lévy [6]) and note that subtracting the linear term yields a Brownian bridge, which the written proof uses as (E4) in Lemma 19 of sources/proof.md to interpolate prescribed independent Gaussian increments on a partition. The Lean proof replaces this step by an argument of its own: Table.standard_brownian_exists obtains a scalar Brownian motion from the ported developments listed above, Table.motion_exists builds a vector motion with positive semidefinite covariance from independent copies, and Table.MotionData.join concatenates independent segments. Also doi:10.1088/1751-8113/49/4/043001."
+  - title: "Brownian Motion"
+    authors:
+      - "Peter Mörters"
+      - "Yuval Peres"
+    id: "Zbl 1243.60002"
+    type: book
+    location: "https://zbmath.org/1243.60002"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "General textbook reference on Brownian motion (Cambridge University Press, 2010; doi:10.1017/CBO9780511750489). The written proof's external step (E4) is Paul Lévy's midpoint construction (credited under Paul Lévy and Denis S. Grebenkov, Dmitry Beliaev and Peter W. Jones above); the Lean proof builds Brownian motion from the ported developments listed above (Table.standard_brownian_exists, Table.motion_exists, Table.MotionData.join) and does not use this book."
+  - title: "Coincidence of critical thresholds for Collatz-type maps: why the divisor prime must be two"
+    authors:
+      - "Antonios D. Chronopoulos"
+    id: "doi:10.5281/zenodo.21958072"
+    type: paper
+    location: "Zenodo preprint (2026). https://doi.org/10.5281/zenodo.21958072"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Table.offsetLaw_mutuallySingular_of_drift_neg gives by another argument, for the table p = 2, q = 5, d = (0, 1), r = (0, 1), the singularity in the case (a, q) = (5, 2), b = 1 of Theorem 1.7. Grouping the letters at the ones identifies the two laws; that step is not formalized. Theorem 1.6 (the law is absolutely continuous or singular) and the other cases of Theorem 1.7 are not claimed here."
+  - title: "Tilted 3-adic Syracuse laws: absolute continuity, dimension and the limits of L²"
+    authors:
+      - "David Leen"
+    id: "doi:10.5281/zenodo.23268832"
+    type: paper
+    location: "Zenodo preprint, version 1 (2026). https://doi.org/10.5281/zenodo.23268832"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Table.drift_pos_iff_absolutelyContinuous gives by another argument, for the classical table p = 2, q = 3, d = (0, 1), r = (0, 1), the absolute continuity at θ = 1/2 in Theorem B(a). Grouping the letters at the ones identifies the two laws; that step is not formalized. The finite relative entropy, the other values of θ and the rates of Theorem B(b) are not claimed here."
+  - title: "Brownian motion in Collatz orbits"
+    authors:
+      - "David Leen"
+    id: "doi:10.5281/zenodo.23269488"
+    type: paper
+    location: "Zenodo preprint, version 2 (2026). https://doi.org/10.5281/zenodo.23269488"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Theorems 1 and 4(a) prove a Brownian limit for the first-passage clock of the Collatz map stopped at the orbit minimum, jointly with the minimum and terminal labels, for n uniform on the integers of [2, X]. For the classical table p = 2, q = 3, d = (0, 1), r = (0, 1), Table.clock_coefficients changes this setting: it couples the clock of N uniform on the integers of [X, 2X), down to the height (log X)^B for every B > 0 and all large X, with a Brownian motion at a quantitative error and the same coefficients. The proof is a separate one, and the joint limit with the minimum and the labels is not claimed here."
+  - title: "The stochastic 3x+1 model is a theorem: Brownian structure of Collatz orbits"
+    authors:
+      - "David Leen"
+    id: "doi:10.5281/zenodo.23652463"
+    type: paper
+    location: "Zenodo preprint, version 2 (2026). https://doi.org/10.5281/zenodo.23652463"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey for context. Its Theorem A collects results proved in other papers, among them the Brownian limit (A.I) and the absolute continuity at θ = 1/2 (A.V) of the two papers of David Leen listed above."
+  - title: "A power-saving bound, uniform in the endpoint, for Collatz orbits that stay above a fixed barrier"
+    authors:
+      - "Hiroyuki Nashida"
+    id: "doi:10.5281/zenodo.22986671"
+    type: paper
+    location: "Zenodo preprint, revision r8 (2026). https://doi.org/10.5281/zenodo.22986671"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 1.1 bounds the number of N ≤ X whose Collatz orbit stays above N₀ by K N₀^(−c′) X with an explicit c′. For the classical table p = 2, q = 3, d = (0, 1), r = (0, 1), Table.deadline gives by another argument a bound of this kind on shells: for real X ≥ 3 and 1 ≤ y ≤ X, the proportion of integers in [X, 2X) whose orbit stays above y is at most C y^(−d), with C, d > 0 not explicit. The exponent c′ is not claimed here."
+  - title: "A power saving in natural density for generalized Collatz maps"
+    authors:
+      - "Hiroyuki Nashida"
+    id: "doi:10.5281/zenodo.22986678"
+    type: paper
+    location: "Zenodo preprint, revision r5 (2026). https://doi.org/10.5281/zenodo.22986678"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 1.1 bounds the number of N ≤ X whose orbit stays above N₀ by K X N₀^(−c) for the maps with one multiplier q < p^(p/(p−1)). For the admissible tables with d_0 = r_0 = 0, d_j = 1 for j ≠ 0 and positive drift, Table.deadline gives by another argument a bound of this kind on shells: for real X ≥ 3 and 1 ≤ y ≤ X, the proportion of integers in [X, 2X) whose orbit stays above y is at most C y^(−d), with C, d > 0 not explicit."
+  - title: "Polylogarithmic Descent for Almost All Collatz Orbits in Natural Density"
+    authors:
+      - "Idris Ali Shaik"
+    id: "doi:10.5281/zenodo.22525724"
+    type: paper
+    location: "Zenodo preprint, version 4.0.0 (2026). https://doi.org/10.5281/zenodo.22525724"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Theorem 1.1 with (1.5) bounds the exceptions to descent below a power of log n within a centred time window on dyadic shells. For the classical table p = 2, q = 3, d = (0, 1), r = (0, 1), Table.deadline gives by another argument only a deadline: for real X ≥ 3 and 1 ≤ y ≤ X, the proportion of integers in [X, 2X) that do not reach [1, y] within A₀ log(2X) steps is at most C y^(−d), with A₀, C, d > 0 not explicit. The time window, the explicit rate and the bound on the height of the orbit are not claimed here."
+  - title: "Almost all Collatz orbits attain almost bounded values in natural density"
+    authors:
+      - "Jaan Allikvere"
+    id: "doi:10.5281/zenodo.21499244"
+    type: paper
+    location: "Zenodo preprint, version 2 (2026). https://doi.org/10.5281/zenodo.21499244"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Allikvere’s Theorem 1.3 gives a deadline of log N / log(4/3) + C_K (log(N + 2))^0.8 steps of the odd-to-odd Syracuse map. For all real x ≥ 2 and integers N₀ ≥ 2, at most C₀ x ((log N₀)^(−1/29) + x^(−1/2000)) odd positive integers N ≤ x fail to reach [1, N₀] by that deadline. The constants C_K and C₀ are absolute. For comparison, specialize Table.deadline to the classical shortcut map with p = 2, q = 3, d = (0, 1), r = (0, 1). There exist A₀, C, d > 0 such that for all real X ≥ 3 and 1 ≤ y ≤ X, the proportion of all integers in [X, 2X) that fail to reach [1, y] within A₀ log(2X) shortcut steps is at most C y^(−d). This shell bound leaves A₀, C and d unspecified. The two deadlines are different results. Theorem 1.3 gives the leading constant 1/log(4/3) of its clock, counts odd-to-odd steps and concerns odd N ≤ x. Table.deadline counts shortcut steps, concerns all integers in a shell and specifies no constant. Theorem 1.3 is neither proved nor used here. The compared statements do not include Allikvere’s clock or explicit exponents, or the results for divergent thresholds in Theorem 1.2 and Corollary 1.4."
+  - title: "Almost-Bounded Orbits in Natural Density for the Decimal Last-Digit Ouroboros Map (with a Lean 4 Formalization for Classical Collatz)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "doi:10.5281/zenodo.25102050"
+    type: paper
+    location: "Zenodo preprint, version 3 (2026). https://doi.org/10.5281/zenodo.25102050"
+    relationship: background
+    author_endorsement: participated
+    note: "Context on natural density: an earlier work on almost bounded orbits of the decimal last-digit map and the classical Collatz map. Its density theorems are not among the compared statements."
+  - title: "Uniform First-Landing Transport, Quantitative Band Transfer, and Structural Obstructions Beyond Two Windows"
+    authors:
+      - "Tyler B. Hughes"
+    id: "doi:10.5281/zenodo.25507172"
+    type: paper
+    location: "Zenodo preprint, version 4 (2026). https://doi.org/10.5281/zenodo.25507172"
+    relationship: background
+    author_endorsement: participated
+    note: "This paper derives a uniform deadline bound for the Collatz map and the decimal shortcut map from a transport hypothesis and a shell hypothesis. The proof here uses neither this theorem nor its hypotheses."
+  - title: "Collatz-Type Arithmetic Dynamics II: Maximal Coprime Sub-Heppner Tao Theory — Natural Density One, Pure Matthews–Watts Maps, Irreducible Numerator Balls, and Anisotropic Boundaries"
+    authors:
+      - "Daisuke Fujii"
+    id: "doi:10.5281/zenodo.25642918"
+    type: paper
+    location: "Zenodo preprint, version 1.0 (December 27, 2026). https://doi.org/10.5281/zenodo.25642918"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Definition 2.1.1 includes all our tables with v > 0 on ℤ. For C = {j : d_j = 0} nonempty, Lemma 5.2.1(iii) identifies the density after k returns, and Lemma 5.2.3(ii) bounds successive L¹ differences. For C empty, Theorem 6.2.2(ii) gives the bound when max_j q^(d_j) ≥ p. Reversing the return words and summing with A = 2, we deduce (ii) in these cases. The oscillation keeps raw length and multiplier counts. Our (iii) also keeps both ends and a growing prefix. Theorem 1.1.1 states natural-density-one descent below each divergent threshold. Our (c) gives a deadline with a power bound in the target. The Lean proof is independent."
+  - title: "On absolute continuity and maximal Garsia entropy for self-similar measures with algebraic contraction ratio"
+    authors:
+      - "Lauritz Streck"
+    id: "arXiv:2303.07785"
+    type: paper
+    location: "arXiv:2303.07785v2 (June 24, 2024). https://arxiv.org/abs/2303.07785v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Corollary 1.8 equates absolute continuity on the contraction space, power Fourier decay and maximal Garsia entropy for a finite integer digit law and one algebraic contraction ratio with no conjugate of modulus one. Our ratios q^(d_j)/p vary with j."
+  - title: "Self-similar sets and self-similar measures in the p-adics"
+    authors:
+      - "Kevin G. Hare"
+      - "Tomáš Vávra"
+    id: "arXiv:2307.07375"
+    type: paper
+    location: "arXiv:2307.07375v2 (July 17, 2023). https://arxiv.org/abs/2307.07375v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Section 1 considers p-adic contractions x ↦ ±p^k x + d with k ≥ 1 and rational d in ℤ_p. Section 7 studies local dimensions of self-similar measures. Our ratios q^(d_j)/p in ℤ_q have unit factor 1/p."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "EquivalenceAbsoluteContinuityDigitErasureBrownian"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "EquivalenceAbsoluteContinuityDigitErasureBrownian/Verify.lean"
+  sanity_file: "EquivalenceAbsoluteContinuityDigitErasureBrownian/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 18
+  exact_claims: 18
+  total_claims: 18
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - id: "https://github.com/teorth/IEANTN"
+    relationship: adapts
+    note: "Weights and proof strategy of the Rosser–Schoenfeld estimate used by the Matveev development."
+  - id: "https://github.com/leanprover/lean-eval"
+    relationship: adapts
+    note: "Statement and height convention for the Baker–Wüstholz bound."
+  - id: "https://github.com/TauCetiProject/TauCetiRoadmap"
+    relationship: adapts
+    note: "Target statement of the additive form of Matveev's bound."
+  - id: "https://github.com/RemyDegenne/brownian-motion"
+    relationship: adapts
+    note: "Continuous modification and scalar Brownian construction, commit 497e5e2a60450796f75ab920e6c33addae4d644d."
+  - id: "https://github.com/RemyDegenne/kolmogorov_extension4"
+    relationship: adapts
+    note: "Projective limit for the Gaussian family, commit 7d76e184c3d2138a2741baf923b57e9a01b9cf25."
+  - id: "https://github.com/jcobosmeta/lean-matveev-theorem"
+    relationship: adapts
+    note: "Apache 2.0 code by Javier Cobos del Álamo and the lean-matveev-theorem contributors at commit f01066a577bb91287ca1b2005abcf399ddfd05b8. In the Lean proof of phase averaging, Table.log_form_bound uses the port of Matveev.bakerWustholz."
+
+status:
+  scope: "For admissible tables, Lean proves all 18 compared statements, including the four-way equivalence, exclusion of zero drift, singularity for negative drift and the clock coefficients and parts (a)–(d) for positive drift."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the declarations listed in Verify.lean."
+      prompting_notes: "AI systems wrote the statements and proofs, including the coding and guarded-word modules."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. Challenge.lean contains specification placeholders for the Palomar Comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "Lengths of words, the reversed time of the letters and the q-adic integers follow the written proof; ℤ_q is the q-adic completion of ℤ for any q ≥ 2. Total variation is the supremum over measurable events."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "EquivalenceAbsoluteContinuityDigitErasureBrownian"
+  theorems:
+    - name: "Table.T_spec"
+      informal: "On positive integers T is the exact quotient (q^(d_j) n + r_j)/p and is positive."
+    - name: "Table.isUnit_natCast_p"
+      informal: "p is a unit of ℤ_q."
+    - name: "Table.fromDigits_tendsto"
+      informal: "The partial sums of a digit sequence converge in ℤ_q."
+    - name: "Table.mu_pos"
+      informal: "The mean exponent μ is positive."
+    - name: "Table.sigma_pos"
+      informal: "The standard deviation parameter σ is positive."
+    - name: "Table.expSum_tendsto_ae"
+      informal: "Almost surely S_n tends to infinity."
+    - name: "Table.offset_tendsto_ae"
+      informal: "Almost surely B_n converges to B_∞ in ℤ_q."
+    - name: "Table.drift_ne_zero"
+      informal: "The drift v is never 0."
+    - name: "Table.drift_pos_iff_absolutelyContinuous"
+      informal: "v > 0 if and only if the law of B_∞ is absolutely continuous with respect to Haar measure."
+    - name: "Table.drift_pos_iff_uniform_erasure"
+      informal: "v > 0 if and only if for every integer k ≥ 1 some δ > 0 gives marked digit erasure with total-variation error O(m^(−A)) uniformly in n, m ≥ 1 for each A > 0."
+    - name: "Table.drift_pos_iff_clock_coupling"
+      informal: "v > 0 if and only if the first-passage clock admits a Brownian coupling with fixed coefficients a, b > 0 and the rates of (iv) for every B > 0."
+    - name: "Table.offsetLaw_mutuallySingular_of_drift_neg"
+      informal: "If v < 0 the law of B_∞ is singular with respect to Haar measure."
+    - name: "Table.clock_coefficients"
+      informal: "If v > 0 the clock coupling holds for every B > 0 with a = 1/v and b = σ/v^(3/2). Any positive pair that works for every B > 0 equals this pair."
+    - name: "Table.entrance_limit"
+      informal: "If v > 0 there is a unique family of entrance laws ν_y, and it is projective."
+    - name: "Table.joint_coupling"
+      informal: "If v > 0 for every integer k ≥ 1 and B > 0 the clock and word counts couple as in (a) with a Brownian motion of covariance Σ_k independent of a variable of law ν_{L^B}."
+    - name: "Table.deadline"
+      informal: "If v > 0 first passage happens by A_0 log(2X) except with probability at most C y^(−d) for X ≥ 3 and 1 ≤ y ≤ X, and ν_y({D}) ≤ C y^(−d) for y ≥ 1."
+    - name: "Table.conditional_path_limit"
+      informal: "If v > 0 for fixed y ≥ 1, integer k ≥ 1 and integer 1 ≤ i ≤ y with ν_y({i}) > 0, the normalized clock and word-count path conditioned on H_y(N) = i converges in distribution in the uniform metric to Brownian motion of covariance Σ_k."
+    - name: "branchPowerClassification"
+      informal: "The full theorem: v ≠ 0, the equivalences (i)–(iv), the coefficients and parts (a)–(d) when v > 0, and singularity of the offset law when v < 0."

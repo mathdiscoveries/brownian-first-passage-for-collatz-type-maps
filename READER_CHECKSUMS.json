@@ -1,0 +1,2021 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "bdfeb40251f5cddd65983ed7a097d014004589356ee0520708de7c0a5b6c8d58",
+      "source_lines": 250,
+      "reader_sha256": "584c4747c344c0f0caf5cf10daf3dc3cd98c506869391640a563de7d9b25b26d",
+      "reader_lines": 300,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "6dedc5d58236d338ef67eaf07b7a8b1a0258623d7659a6814ebfb4b9db641a53",
+      "source_lines": 9,
+      "reader_sha256": "75f085750465b2b9f386a6edb9350442af835761fd0aae48fc26a4154740c034",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/AdditiveForm.lean",
+      "source_sha256": "aafbd1163e7da2219e2cc991c4ff84036f21486469ded355addea2c530a63f0f",
+      "source_lines": 499,
+      "reader_sha256": "aafbd1163e7da2219e2cc991c4ff84036f21486469ded355addea2c530a63f0f",
+      "reader_lines": 499,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8f303b6b78a46a2acfcf3c5d1daeffc4b1b3d2521be3e9d7cc1a20c31af1c7a0",
+      "dossier_code_sha256": "c6475414e0ae0914f577bc5ec531fce4227fd11407ef9ab46a53adca223fcd60",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "mod_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/AssembleY.lean",
+      "source_sha256": "38c564ed2fd30b9b96f0b9cec718ece704fe25530209ba444905d20c3bdc43f0",
+      "source_lines": 165,
+      "reader_sha256": "38c564ed2fd30b9b96f0b9cec718ece704fe25530209ba444905d20c3bdc43f0",
+      "reader_lines": 165,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "86d505388270ff67364047a5eed985fa3292534255565af4eccb5a7a616358e4",
+      "dossier_code_sha256": "2a47f8676aaaa7ae6ac14d61a4286d9dbf4e789c328f71a292641a86e067f668",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/AuxSystem.lean",
+      "source_sha256": "b9fa45c9a4af09bc89d2be1955cd1a20cdb42237df99251b8632edb08987db38",
+      "source_lines": 122,
+      "reader_sha256": "b9fa45c9a4af09bc89d2be1955cd1a20cdb42237df99251b8632edb08987db38",
+      "reader_lines": 122,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b9ceb6fdaa73b557a3aa339c2fbdb66ff8adca529c1f4e2341aee7e62b5cf45c",
+      "dossier_code_sha256": "1906345e4d47667fd82c0d3c5cebc8c25f4331141911c377b5c257ed9d877431",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/BakerWustholz.lean",
+      "source_sha256": "3fc79daf99439e7ba23985ae63ad8ef5573456fc25b59f95d6a1bce7c18a0077",
+      "source_lines": 427,
+      "reader_sha256": "3fc79daf99439e7ba23985ae63ad8ef5573456fc25b59f95d6a1bce7c18a0077",
+      "reader_lines": 427,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0e0c2f3d37b22668bd18e7962f2fde27cca0e783d6f95096e8bb2bdd13d3e4e9",
+      "dossier_code_sha256": "6809191e12ec2516a9c0fc1ceaeab02ce962df28f19088254ce575597e10b038",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/BinomialPoly.lean",
+      "source_sha256": "f75f32847d52acd14e76e5f52fe92dc0862e1706a971b464eed14b905070688c",
+      "source_lines": 233,
+      "reader_sha256": "f75f32847d52acd14e76e5f52fe92dc0862e1706a971b464eed14b905070688c",
+      "reader_lines": 233,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "eeb60590a60bd344bbfe8efc5fa7d386d949f6b566b8c40aa30b8517262aa220",
+      "dossier_code_sha256": "665bdf57b0a4f21299d68c9ef4673ec868918103a1da1b228805006c69943394",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/BlichfeldtProof.lean",
+      "source_sha256": "69b107690c34cd93aded414d3e001d7cc68aa01851151436e7565b0ad0931d3c",
+      "source_lines": 178,
+      "reader_sha256": "69b107690c34cd93aded414d3e001d7cc68aa01851151436e7565b0ad0931d3c",
+      "reader_lines": 178,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "dffecaacd2536cfaa6f9fc7607dbc4b0d23c787892cee9f8fd3d43d602ee559a",
+      "dossier_code_sha256": "c84a8ea807a8dc8f3bf3d9c45ba5a9ac56fe24604617071b697b85ba419353cd",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Chain20.lean",
+      "source_sha256": "652833857c90439fe4a4eb624f9ce96866c448d9fe0a41fc5a1c5934a3c65116",
+      "source_lines": 56,
+      "reader_sha256": "652833857c90439fe4a4eb624f9ce96866c448d9fe0a41fc5a1c5934a3c65116",
+      "reader_lines": 56,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "096f9fac9f05dee89c1b6a77d4ce809da87e9b88094b37b5b898712e698a9f9f",
+      "dossier_code_sha256": "cbacf77db87f3ad879a80359a499db08ab5b8394d36aa81e53041ed902e89131",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/CircleNumerics.lean",
+      "source_sha256": "75040ebb9d27b5eae59b73e286f1fffee16eeb4531c6a160270ef959dce3e9fc",
+      "source_lines": 358,
+      "reader_sha256": "75040ebb9d27b5eae59b73e286f1fffee16eeb4531c6a160270ef959dce3e9fc",
+      "reader_lines": 358,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c6ba95585482edbe26ba229250385620d797c3274603be5e84b8182a197a5d5d",
+      "dossier_code_sha256": "1fcce6cc1f13271e7a09d0bc39c5b3aee1ef77960ffedc59373d800913ce1a66",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/Blichfeldt.lean",
+      "source_sha256": "61bffaf81a4a5a510b2b695f768c554b82237b5557bb51c7e48d4dd6935db6ce",
+      "source_lines": 40,
+      "reader_sha256": "61bffaf81a4a5a510b2b695f768c554b82237b5557bb51c7e48d4dd6935db6ce",
+      "reader_lines": 40,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8019a754b973170110cf7d943848a8d2c611fe5f2add6c556b752b74cba3e4a2",
+      "dossier_code_sha256": "3541df214530f21fbccfab961f2d593da3952957e3c1e570aa242a2bcf647984",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/Interpolation.lean",
+      "source_sha256": "3b13ad2bc2867975a5d1a520534d3f511f65c02aa913deeb2196ca9c6ef6bd9e",
+      "source_lines": 82,
+      "reader_sha256": "3b13ad2bc2867975a5d1a520534d3f511f65c02aa913deeb2196ca9c6ef6bd9e",
+      "reader_lines": 82,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8e5f0544b08a2afec09f7340e81978c1efc2971967d4c43fb33954f65863e03d",
+      "dossier_code_sha256": "b0dd5dcec28a9465033299c5b47059beac37fbfec722181fc7a9e3bc2b7869d2",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/Kummer.lean",
+      "source_sha256": "aba2d4d5f9f887d8e13d4e40052f61995b5ae855ca832dc4e5df6683701aeaea",
+      "source_lines": 43,
+      "reader_sha256": "aba2d4d5f9f887d8e13d4e40052f61995b5ae855ca832dc4e5df6683701aeaea",
+      "reader_lines": 43,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c0f4d065d38e68dea3f80308ee75aac7124acca28465eb19c258176fc56e886a",
+      "dossier_code_sha256": "eed9a6cd4c578e6ad49f98a6719b6617c9658d452be37ce23b8728222a02a307",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/Matveev1Lemma51.lean",
+      "source_sha256": "ca419cd54a69c7cb2b160b2e22ef9d46ce7894c9a2f701a8f5e497cb41a22fe3",
+      "source_lines": 99,
+      "reader_sha256": "ca419cd54a69c7cb2b160b2e22ef9d46ce7894c9a2f701a8f5e497cb41a22fe3",
+      "reader_lines": 99,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "65e00ba32a1acb33698448fbe42a570144fe3d77ecd51d540467c4206923dddb",
+      "dossier_code_sha256": "43ba61611a88e2df930c37186c719e01ff83b0d3daed94ee274b0e48157bedff",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/MatveevLemma81.lean",
+      "source_sha256": "4d94c82fe9a4f143da03dd9e7d562e9938ae223e9ae91ddbc73f25fbeea0aeab",
+      "source_lines": 62,
+      "reader_sha256": "4d94c82fe9a4f143da03dd9e7d562e9938ae223e9ae91ddbc73f25fbeea0aeab",
+      "reader_lines": 62,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7e78c7e28fe9b12c79646db884451d31fc32c2b54966d3c880b471fd0161e040",
+      "dossier_code_sha256": "5fc83aba0a3ff34a2139f3e437bd3f65c519647db53a082f22f54d7645f134fd",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/MatveevProp192.lean",
+      "source_sha256": "603a8a3023730c7096387f1fc4926e16c5691276975c87d85349b16b7fecb114",
+      "source_lines": 86,
+      "reader_sha256": "603a8a3023730c7096387f1fc4926e16c5691276975c87d85349b16b7fecb114",
+      "reader_lines": 86,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a678e1d0e1f97ea682e761164dc4a76172efc53633f36d884e3668f8b48050c7",
+      "dossier_code_sha256": "5ac430d3d121e2aff4b6b9fb8bde2cc2dfdd0e922686d897ec30b4386b529294",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/MatveevProp51.lean",
+      "source_sha256": "1a6f946be109ed57d1d141aa95507a4c0d2b687cd7645ca03f1a5139be2238a1",
+      "source_lines": 87,
+      "reader_sha256": "1a6f946be109ed57d1d141aa95507a4c0d2b687cd7645ca03f1a5139be2238a1",
+      "reader_lines": 87,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0e8c86855e31f136dd2eaa08e9c62345c1c148b4c44208e9c4c51a733f9fa31c",
+      "dossier_code_sha256": "6db0aa5147dcb236e714fa43d6f35e625ede4a3aad10dea47fd9a7bc47a97345",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/MatveevProp52.lean",
+      "source_sha256": "cc25c417d685dec665eb6de7396db3282ef3dd543bf7c9b6af2ee9e1fcd12b64",
+      "source_lines": 52,
+      "reader_sha256": "cc25c417d685dec665eb6de7396db3282ef3dd543bf7c9b6af2ee9e1fcd12b64",
+      "reader_lines": 52,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "678bbed0570729b83b93b8dd2e105362bd4a2335ca9dfe80f12af9052c123e9a",
+      "dossier_code_sha256": "deb171f93fc3f7a67650db29b60c5467982f6c8820b6d7f9e7d5303ffa1631c9",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/MatveevRelations.lean",
+      "source_sha256": "873be3dc6a8d4f2329a9a1f73409afbb3d141d200fa70978137ccd5c993dbf42",
+      "source_lines": 65,
+      "reader_sha256": "873be3dc6a8d4f2329a9a1f73409afbb3d141d200fa70978137ccd5c993dbf42",
+      "reader_lines": 65,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4a0abdca564b70ac646077d2b701e392fa6990cf2c4cd6be3b4342dd54bb36a5",
+      "dossier_code_sha256": "c6ae1ae83b3727fb24e5fe83d8ccd5fcc2691f06157da987264c26dd4f49b287",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/MatveevSiegel.lean",
+      "source_sha256": "ac2be42cc5e5853b3c8533212b1dd8de76559dea2dee15160652e7f18c33f241",
+      "source_lines": 63,
+      "reader_sha256": "ac2be42cc5e5853b3c8533212b1dd8de76559dea2dee15160652e7f18c33f241",
+      "reader_lines": 63,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3a6b94cd2dd211aef2bc547c6a7497c1e4fa5cffb300e78afdf354735e0b2f7d",
+      "dossier_code_sha256": "5f66a34f657a480fad9991fc316f9d1c210020a8ac9c3d7260ae9ed308c94fa7",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cited/RosserSchoenfeld.lean",
+      "source_sha256": "48af20f96d8fdacc11f882b8947685756d9d606c6db12daa935366c824d8abf2",
+      "source_lines": 39,
+      "reader_sha256": "48af20f96d8fdacc11f882b8947685756d9d606c6db12daa935366c824d8abf2",
+      "reader_lines": 39,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "64f276f1722ca87f5a8ede9cf6d33657a147a4380531627a0c27f4558fe07759",
+      "dossier_code_sha256": "87b986d56c0d172e6988e03f2a48a7c327d1ea4c3914c4aec285e3b365c48bc1",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/ContractReduction.lean",
+      "source_sha256": "3c2c0f551d912db27f8b459d1e78ce8c228f764242918ae93c8f780a433be171",
+      "source_lines": 574,
+      "reader_sha256": "3c2c0f551d912db27f8b459d1e78ce8c228f764242918ae93c8f780a433be171",
+      "reader_lines": 574,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "d54ea2e69c23f6e4f48143e5550ddf446f663db7d6da635b7d6ad3277db0cb89",
+      "dossier_code_sha256": "445a91b0fefed269f267bd1d542b55f282c2b578c2458f95604ef4e90e5dbe34",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cor23.lean",
+      "source_sha256": "c1201dab7c4a6ae7c820544c56aee36ebd185f5aaefa4745d5a6c3c10b29ba00",
+      "source_lines": 213,
+      "reader_sha256": "c1201dab7c4a6ae7c820544c56aee36ebd185f5aaefa4745d5a6c3c10b29ba00",
+      "reader_lines": 213,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "42dac0a4b720841a930e10f61c76c53a0d3ca77022d74792bb7ad1ee9ae4f89a",
+      "dossier_code_sha256": "76f08fc84ab6b69fa315512fb162ff1ade0d1efa8f24b4bd1da80e130f0852cb",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cor23Numerics.lean",
+      "source_sha256": "2f04bd70e5f7323711402006a9dc1eaff8ed622e186920c67be2d0af192c4d2c",
+      "source_lines": 266,
+      "reader_sha256": "2f04bd70e5f7323711402006a9dc1eaff8ed622e186920c67be2d0af192c4d2c",
+      "reader_lines": 266,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a7ba9039adf88f6959f87122a598b8ae198b46401c4611ac66b48ce6660b82f7",
+      "dossier_code_sha256": "241a25edaecf5e5cd7cf145f614ca33bd0288c2d60d546f94006a28ab7185aa6",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Core.lean",
+      "source_sha256": "aeae8bb6f7e6fc4d8efcf3d339f96e4ddee7207a236f56b4811d5122a106fd9d",
+      "source_lines": 141,
+      "reader_sha256": "aeae8bb6f7e6fc4d8efcf3d339f96e4ddee7207a236f56b4811d5122a106fd9d",
+      "reader_lines": 141,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ad237ff296b1cfa8909378eba008c83046c9bf23a492cdf87c052ec2ece9af55",
+      "dossier_code_sha256": "72a15629777bc90ba86a9d754e357d622dfaf396c072d08fde555518d4bc18e7",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Cramer.lean",
+      "source_sha256": "54986984d11f7e49a34be78579239113b915c8a9d5786f03d3f6a856c34014bf",
+      "source_lines": 211,
+      "reader_sha256": "54986984d11f7e49a34be78579239113b915c8a9d5786f03d3f6a856c34014bf",
+      "reader_lines": 211,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9c2c564c57cddd60b1391c580213c253c830829f4d519a0398d4f8c2af7abbf7",
+      "dossier_code_sha256": "c25abeca8dfa0db8d471468326ef3f657a002ae6f315d1b4f5846e804821146b",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/CramerCoeffs.lean",
+      "source_sha256": "99a862aa17e01f8964c625dc68421977ea8292841dade334e16dd2f6d7a2e775",
+      "source_lines": 244,
+      "reader_sha256": "99a862aa17e01f8964c625dc68421977ea8292841dade334e16dd2f6d7a2e775",
+      "reader_lines": 244,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "aa7ba6d3da284e163471d021d4b95ffa7cda7708973087a2f410d8e5f0cfc4d2",
+      "dossier_code_sha256": "9234a7533468965ca367bc362f9cbbdb6d19cac823f0aa9de47455914c5aca0a",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/ExpPart.lean",
+      "source_sha256": "29f2fe3b13aa9d9fe24f781eb1802b7df02d76fc6d19a24ee9e384bb7c923442",
+      "source_lines": 93,
+      "reader_sha256": "29f2fe3b13aa9d9fe24f781eb1802b7df02d76fc6d19a24ee9e384bb7c923442",
+      "reader_lines": 93,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "d91b0478dba8aaf9978f8aecd06297b05c1a6c871e703afc8f8eab82f0d8d5e1",
+      "dossier_code_sha256": "7f7656ccc3c55069e596fa4a5c6bebe384b946e99a1df24c035a8959dd16156c",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/IndexBound.lean",
+      "source_sha256": "a09a70e845ce31ddccc44083620bb3a5a8c02caf67c14256e06eacd6bad8ac90",
+      "source_lines": 648,
+      "reader_sha256": "a09a70e845ce31ddccc44083620bb3a5a8c02caf67c14256e06eacd6bad8ac90",
+      "reader_lines": 648,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e197a60ed4bdaa05cca0ae940286968033517b75a7bdf3a02dae5cfee4dda0cc",
+      "dossier_code_sha256": "e274c0814aac821025d5c49e2269e866f3d4590af95f3fdd9df9d2c1f5cb624d",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          473,
+          false,
+          "decl_doc"
+        ],
+        [
+          549,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/InterpFormula.lean",
+      "source_sha256": "a68f68681b5cef8da0264b165244fa96e8ddd3fe9b2ca35ad9580d009a3820d1",
+      "source_lines": 405,
+      "reader_sha256": "a68f68681b5cef8da0264b165244fa96e8ddd3fe9b2ca35ad9580d009a3820d1",
+      "reader_lines": 405,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8842fb75e655f2b7d21197be56e49a603cd079a3b387624d3c62aaaaacc5a7a2",
+      "dossier_code_sha256": "fbac081e9518a6b27d4d03a56268598fb776cb9450217b1a7031726717ceb100",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Kummer18.lean",
+      "source_sha256": "7337de8d5c37447a77db0bd9d9ea9fd0fc75fa477d88f61d11a90b2056426867",
+      "source_lines": 81,
+      "reader_sha256": "7337de8d5c37447a77db0bd9d9ea9fd0fc75fa477d88f61d11a90b2056426867",
+      "reader_lines": 81,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4ed459b8d5c1f589821d746058783ca98d5ae84cd64fff9ffcb454178932d46c",
+      "dossier_code_sha256": "cfe9ad47d241aa79d3d23186392d6c0644c8c878808dd3d729d452ff44f033ef",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Lemma161.lean",
+      "source_sha256": "4acdb2981271fb4348763d35aa50ad210b5b2c4cac0eac3ee04ac19155e88390",
+      "source_lines": 252,
+      "reader_sha256": "4acdb2981271fb4348763d35aa50ad210b5b2c4cac0eac3ee04ac19155e88390",
+      "reader_lines": 252,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "fc9083784afcead2ed3a1d64265fcad2ac0b058d036c911a4fed65ebf3843771",
+      "dossier_code_sha256": "8febab810dbac7808dba8c0e0c745f1a70416ec4e922b1068c6bd7258f21c25a",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Lemma31.lean",
+      "source_sha256": "ddb8f70bc8231cfcb898d0938d05260b7bb7a4622540c11b44ee7b23155da93e",
+      "source_lines": 213,
+      "reader_sha256": "ddb8f70bc8231cfcb898d0938d05260b7bb7a4622540c11b44ee7b23155da93e",
+      "reader_lines": 213,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9b6f8d38932ca332cca173171060d1946bc324030862b530f9b170b2ba7e30f6",
+      "dossier_code_sha256": "73f5b9707406e1083a3eb3ff4921eb9b806abed068b86043c8b2c97547781687",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/LinearForms.lean",
+      "source_sha256": "16045d9ba90e167c903857314e932e3941bea8028f1a4c26637dd0e0c6b3702c",
+      "source_lines": 85,
+      "reader_sha256": "16045d9ba90e167c903857314e932e3941bea8028f1a4c26637dd0e0c6b3702c",
+      "reader_lines": 85,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c847ff79a89c25e4ef72e59e190d0a4ca6e0b696e5daf072a73c9089ccc12ae3",
+      "dossier_code_sha256": "a576c9595184c32e5985ada3b2466b907670656778c1bd66768baf42d992074e",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/MahlerBound.lean",
+      "source_sha256": "5120136981e5a1820eea3c511f96b22bed799e5eae31b67ce5cc6513399bca36",
+      "source_lines": 629,
+      "reader_sha256": "5120136981e5a1820eea3c511f96b22bed799e5eae31b67ce5cc6513399bca36",
+      "reader_lines": 629,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "fa1d4533a9e5e7b6a70b7e2fd8739ab1a68e582ee7076158ae71adf01f323dea",
+      "dossier_code_sha256": "80051bb4d535e349b0c7e9963a3a105a26fdff99aba422d3968c262ba0714329",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          526,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/MatveevConstants.lean",
+      "source_sha256": "9eecda4ceff7547963a0536f4e188ac2430a3287f4aded82a9edf46cbcbe6a4c",
+      "source_lines": 75,
+      "reader_sha256": "9eecda4ceff7547963a0536f4e188ac2430a3287f4aded82a9edf46cbcbe6a4c",
+      "reader_lines": 75,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6866ef49bd62670c4d207f203922c79ec554ecea89b3b475441c921cb068cfb1",
+      "dossier_code_sha256": "5718e086fc364fa675407eba9756d61451b3e6cc818810c128893f79197df403",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Num203.lean",
+      "source_sha256": "ce80b7bf818c92be06fcf0965dac595be6bcd5f5991e224fad5f0c597523f6de",
+      "source_lines": 167,
+      "reader_sha256": "ce80b7bf818c92be06fcf0965dac595be6bcd5f5991e224fad5f0c597523f6de",
+      "reader_lines": 167,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "587723e2e543b16b8c73dd3699df3c0b5d6c2c17d88381f9647f27d02f43e048",
+      "dossier_code_sha256": "eaa3793a95adb7c8e462f9a501ec791e041667124f3249ff713ecd171907f989",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Params15.lean",
+      "source_sha256": "f41f201f23975580c8f57c250284253ef14fa886b80d0bc16485bc6cefd1ad01",
+      "source_lines": 709,
+      "reader_sha256": "f41f201f23975580c8f57c250284253ef14fa886b80d0bc16485bc6cefd1ad01",
+      "reader_lines": 709,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7b6f93e7c1f3e041c1c883f3519554e04c614ef338acef2e3a3948cda14931b2",
+      "dossier_code_sha256": "577bdff9000102bb55a63bbe4daa3fb0b775c3c4a4334f21c2b697504001eca7",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ],
+        [
+          367,
+          false,
+          "decl_doc"
+        ],
+        [
+          397,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/PlaceSum.lean",
+      "source_sha256": "52ebad33f7458ee1864ee9b18711e3582d013afdf74301e08d333e3d3b16abfc",
+      "source_lines": 195,
+      "reader_sha256": "52ebad33f7458ee1864ee9b18711e3582d013afdf74301e08d333e3d3b16abfc",
+      "reader_lines": 195,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "09ce26cbe801fbed5024c26292e6857e88806caa166852a297c2bd6378c414ff",
+      "dossier_code_sha256": "939ca3c0ae6c8e15db8b4604d4e8e7c06251b5ed547d7a9aae3b6532c8f052a7",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/ReduceField.lean",
+      "source_sha256": "3f4e1354a7c7e33bb2a6b2dc2cbf12e3009402f0d060a6bf0a8a145169e75df5",
+      "source_lines": 204,
+      "reader_sha256": "3f4e1354a7c7e33bb2a6b2dc2cbf12e3009402f0d060a6bf0a8a145169e75df5",
+      "reader_lines": 204,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "109d7ca154df513f61d21998d96d80e478c85b771ecc410d136a32547aa9ce7a",
+      "dossier_code_sha256": "d5cf6c8f5b183bd3261bf17633917c4b2104f86c55d20234cdc427a753cd9e69",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/SiegelWeighted.lean",
+      "source_sha256": "8f0b309d4233e3d8c06723fb65263b3360e8adffbd021b28d0992d132038abd2",
+      "source_lines": 362,
+      "reader_sha256": "8f0b309d4233e3d8c06723fb65263b3360e8adffbd021b28d0992d132038abd2",
+      "reader_lines": 362,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "49d8297e940fd4855efcf9fd0f37fce89c3cd6eeb0c03ffda76985b9a26849d8",
+      "dossier_code_sha256": "f07829658c93d1703524f4ed637c3296a398a373618a18c68700542db73504a9",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/SmallCircle.lean",
+      "source_sha256": "b64db5450fd166330b7323dbfcb0d957cc841a4905af1d2b683663547437b04e",
+      "source_lines": 374,
+      "reader_sha256": "b64db5450fd166330b7323dbfcb0d957cc841a4905af1d2b683663547437b04e",
+      "reader_lines": 374,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "362597adcd69d73e82f7b3d2b5a069f6dd1d812c5ac0207a71b14c55360ff6b2",
+      "dossier_code_sha256": "f4a4eec7d29ff3d5066a37056322f18457db216e04172c35537e9b9413b9bb33",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/SmallRelations.lean",
+      "source_sha256": "712b92a2ea89cc88b7faa3f72a84e9b37f3a7f48ad8ba94fa27afd576111cafa",
+      "source_lines": 369,
+      "reader_sha256": "712b92a2ea89cc88b7faa3f72a84e9b37f3a7f48ad8ba94fa27afd576111cafa",
+      "reader_lines": 369,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "14ab1f9d0cdf1035240a16df19d17664e64b7cc25a5737d24009256100e78915",
+      "dossier_code_sha256": "6428efc53ffd943629c7c84462570323705d0aeeae5e83e13652eafba15fb5a3",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Statement.lean",
+      "source_sha256": "d40b375d871638c8acc2813863e5e90c15204cd2a31a5622743bf40393efd6d2",
+      "source_lines": 98,
+      "reader_sha256": "d40b375d871638c8acc2813863e5e90c15204cd2a31a5622743bf40393efd6d2",
+      "reader_lines": 98,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f5119b52de474462232e57f1104a8bbf88ba81d09ced49cb045e763928200398",
+      "dossier_code_sha256": "ec51a133b3908ca9d0ea6c2a6da87538d9849d6c8838884f886fc9e7d5d524a0",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/StatementSigned.lean",
+      "source_sha256": "8613f3df465ea5d4243b835319c47a648da45616ecd4a0a6fb16a11982f9ac2d",
+      "source_lines": 115,
+      "reader_sha256": "8613f3df465ea5d4243b835319c47a648da45616ecd4a0a6fb16a11982f9ac2d",
+      "reader_lines": 115,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3d834930174bdd9c6c5301df82559bc88f55264e12a9d2c3ea27bd7089492db0",
+      "dossier_code_sha256": "a05e17ea2a25754ca1c2fc4bb8f75da67922a301019c5a85f117546878226047",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/SubstError.lean",
+      "source_sha256": "1302136a8a93175e63b1587e633ebd7ea8b0a245cf3e9a27be796a193bcf871c",
+      "source_lines": 84,
+      "reader_sha256": "1302136a8a93175e63b1587e633ebd7ea8b0a245cf3e9a27be796a193bcf871c",
+      "reader_lines": 84,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b56d88371bbd0d38ff7364f41d2df4f6cdf052a726a218ca52421eebc000bf5e",
+      "dossier_code_sha256": "a5fd198c166f3fe5a2df4d596e2b8a4c3d5fd283135ac0896631744cdeafd549",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Thm21.lean",
+      "source_sha256": "97bdaa1c14a0005ad6e74972fc35650db05928fb55fbe1be2e3ebad9c5b6b9d2",
+      "source_lines": 299,
+      "reader_sha256": "97bdaa1c14a0005ad6e74972fc35650db05928fb55fbe1be2e3ebad9c5b6b9d2",
+      "reader_lines": 299,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b15ddf6c2b91eb068a02b9ec1d95cef37f954465caa651f4c3dba00707eccd24",
+      "dossier_code_sha256": "d94537e9a9719d6a4d16430fed161a2d45302ab797c568315759f5627633be8d",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Thm21Irreducible.lean",
+      "source_sha256": "4d5813cd498c017a69f77f8f735577cda278df1b3096cc06dcde57ccec413507",
+      "source_lines": 49,
+      "reader_sha256": "4d5813cd498c017a69f77f8f735577cda278df1b3096cc06dcde57ccec413507",
+      "reader_lines": 49,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "324ccf013ee5b9486570ba38c6617b44f6771c83fc0b1ca07c7baeed1236d001",
+      "dossier_code_sha256": "e94da28c32b0b05069d0d6abe73d30d3dcc62b86d40dc5d7a0209a2691ed8c7e",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Matveev/Thm22.lean",
+      "source_sha256": "16b4072a66f2fdc306de04cfe87f0d54fc18a2cc0e01b2753721d88c91cc8233",
+      "source_lines": 334,
+      "reader_sha256": "16b4072a66f2fdc306de04cfe87f0d54fc18a2cc0e01b2753721d88c91cc8233",
+      "reader_lines": 334,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "67388b3cfb52396f4a90841613d88da94df55fd39ed9da4ea6de68fd61f3f8e5",
+      "dossier_code_sha256": "b03d13a1dd7ce508d98f952ad30f69f0f4c6422d2af18fab93caaa590d750508",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/fidelity-packet-record.json",
+      "source_sha256": "b42b2759149302eacfb2ddf6397865158ba92b649ae1b81a6c38e25f01399759",
+      "source_lines": 330,
+      "reader_sha256": "21f710a3b56acd9325415f9efbf5c58d72fa21e861e31140df5d9065beb3d6ed",
+      "reader_lines": 325,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/fidelity.json",
+      "source_sha256": "10cbdf72ebbaae8c99985bbde5a4d36773ea390cacacc3807745783d03a2d97f",
+      "source_lines": 455,
+      "reader_sha256": "11dfb56b953381c8002ec497d7a9aad088e8fa6ed2e95eebd6921c22de74b666",
+      "reader_lines": 438,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "EquivalenceAbsoluteContinuityDigitErasureBrownian/receipt.json",
+      "source_sha256": "9aa422d40a5b40b54e62a325f5fa5a5202b2c2bf1852bec1b964700684f475e3",
+      "source_lines": 25698,
+      "reader_sha256": "63306976b7e63094bb7186f38157ca33f717430ef848e5d75bf55dfead307873",
+      "reader_lines": 24512,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "5cedb470c3bb0fcc262087dbd16d507686d7082d96e7ff85b9ba31e4cd3666f8",
+      "source_lines": 176,
+      "reader_sha256": "6dc01993bdf790f6475b925021a133429b4eadc080dfa237c3c71f3832d69233",
+      "reader_lines": 178,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "773969c829578850d9d4452e80201414db2649acd227051fc20ca6287fa2ff2e",
+      "source_lines": 624,
+      "reader_sha256": "b333cbe11154a5ede26e66723dd9f315b39805cc3706ffc39f5c095964396fb4",
+      "reader_lines": 624,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

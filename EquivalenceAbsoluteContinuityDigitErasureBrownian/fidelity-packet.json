@@ -1,0 +1,1137 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery",
+          "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Height"
+        },
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": null,
+              "type": "ℕ"
+            }
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height",
+          "type": "ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.Height"
+        }
+      ],
+      "kind": "inductive",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Height",
+      "type": "Type"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "gaussian",
+              "type": "ProbabilityTheory.IsGaussianProcess G P"
+            },
+            {
+              "binder": "explicit",
+              "name": "zero",
+              "type": "∀ᵐ (ω : Ω) ∂P, G 0 ω = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "cont",
+              "type": "∀ᵐ (ω : Ω) ∂P, Continuous fun (t : ↑unitInterval) => G t ω",
+              "type_typed": "∀ᵐ (ω : Ω) ∂P, Continuous fun (t : (↑unitInterval : Type)) => G t ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "mean",
+              "type": "∀ (t : ↑unitInterval) (i : ι), ∫ (ω : Ω), (G t ω).ofLp i ∂P = 0",
+              "type_typed": "∀ (t : (↑unitInterval : Type)) (i : ι), ∫ (ω : Ω), (G t ω).ofLp i ∂P = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "cov",
+              "type": "∀ (s t : ↑unitInterval) (i j : ι), ∫ (ω : Ω), (G s ω).ofLp i * (G t ω).ofLp j ∂P = min ↑s ↑t * S i j",
+              "type_typed": "∀ (s t : (↑unitInterval : Type)) (i j : ι), ∫ (ω : Ω), (G s ω).ofLp i * (G t ω).ofLp j ∂P = min (↑s : ℝ) (↑t : ℝ) * S i j"
+            }
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.mk",
+          "type": "∀ {Ω : Type u} {ι : Type w} [inst : Fintype ι] [inst_1 : MeasurableSpace Ω] {G : ↑unitInterval → Ω → EuclideanSpace ℝ ι}\n  {S : Matrix ι ι ℝ} {P : MeasureTheory.Measure Ω},\n  ProbabilityTheory.IsGaussianProcess G P →\n    (∀ᵐ (ω : Ω) ∂P, G 0 ω = 0) →\n      (∀ᵐ (ω : Ω) ∂P, Continuous fun (t : ↑unitInterval) => G t ω) →\n        (∀ (t : ↑unitInterval) (i : ι), ∫ (ω : Ω), (G t ω).ofLp i ∂P = 0) →\n          (∀ (s t : ↑unitInterval) (i j : ι), ∫ (ω : Ω), (G s ω).ofLp i * (G t ω).ofLp j ∂P = min ↑s ↑t * S i j) →\n            EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov G S P"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "gaussian",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.gaussian",
+          "type": "ProbabilityTheory.IsGaussianProcess G P"
+        },
+        {
+          "binder": "explicit",
+          "name": "zero",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.zero",
+          "type": "∀ᵐ (ω : Ω) ∂P, G 0 ω = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "cont",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.cont",
+          "type": "∀ᵐ (ω : Ω) ∂P, Continuous fun (t : ↑unitInterval) => G t ω",
+          "type_typed": "∀ᵐ (ω : Ω) ∂P, Continuous fun (t : (↑unitInterval : Type)) => G t ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "mean",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.mean",
+          "type": "∀ (t : ↑unitInterval) (i : ι), ∫ (ω : Ω), (G t ω).ofLp i ∂P = 0",
+          "type_typed": "∀ (t : (↑unitInterval : Type)) (i : ι), ∫ (ω : Ω), (G t ω).ofLp i ∂P = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "cov",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.cov",
+          "type": "∀ (s t : ↑unitInterval) (i j : ι), ∫ (ω : Ω), (G s ω).ofLp i * (G t ω).ofLp j ∂P = min ↑s ↑t * S i j",
+          "type_typed": "∀ (s t : (↑unitInterval : Type)) (i j : ι), ∫ (ω : Ω), (G s ω).ofLp i * (G t ω).ofLp j ∂P = min (↑s : ℝ) (↑t : ℝ) * S i j"
+        }
+      ],
+      "kind": "structure",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov",
+      "type": "{Ω : Type u} →\n  {ι : Type w} →\n    [Fintype ι] →\n      [inst : MeasurableSpace Ω] →\n        (↑unitInterval → Ω → EuclideanSpace ℝ ι) → Matrix ι ι ℝ → MeasureTheory.Measure Ω → Prop",
+      "type_typed": "{Ω : Type u} →\n  {ι : Type w} →\n    [Fintype ι] →\n      [inst : MeasurableSpace Ω] →\n        ((↑unitInterval : Type) → Ω → EuclideanSpace ℝ ι) → Matrix ι ι ℝ → MeasureTheory.Measure Ω → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "expSum",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "counts",
+              "type": "(Fin k → Fin p) → ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "firstK",
+              "type": "List (Fin p)"
+            },
+            {
+              "binder": "explicit",
+              "name": "lastK",
+              "type": "List (Fin p)"
+            },
+            {
+              "binder": "explicit",
+              "name": "pre",
+              "type": "List (Fin p)"
+            }
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks.mk",
+          "type": "{p k : ℕ} →\n  ℕ →\n    ((Fin k → Fin p) → ℕ) →\n      List (Fin p) → List (Fin p) → List (Fin p) → EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks p k"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "expSum",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks.expSum",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "counts",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks.counts",
+          "type": "(Fin k → Fin p) → ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "firstK",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks.firstK",
+          "type": "List (Fin p)"
+        },
+        {
+          "binder": "explicit",
+          "name": "lastK",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks.lastK",
+          "type": "List (Fin p)"
+        },
+        {
+          "binder": "explicit",
+          "name": "pre",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks.pre",
+          "type": "List (Fin p)"
+        }
+      ],
+      "kind": "structure",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks",
+      "type": "ℕ → ℕ → Type"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic",
+      "type": "ℕ → Type",
+      "value": "fun (q : ℕ) => AdicCompletion (Ideal.span {↑q}) ℤ",
+      "value_typed": "fun (q : ℕ) => AdicCompletion (Ideal.span {(↑q : ℤ)}) ℤ"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "p",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "q",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "hp",
+              "type": "2 ≤ p"
+            },
+            {
+              "binder": "explicit",
+              "name": "d",
+              "type": "Fin p → ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "r",
+              "type": "Fin p → ℤ"
+            }
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mk",
+          "type": "(p : ℕ) → ℕ → 2 ≤ p → (Fin p → ℕ) → (Fin p → ℤ) → EquivalenceAbsoluteContinuityDigitErasureBrownian.Table"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "p",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.p",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "q",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.q",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "hp",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp",
+          "type": "2 ≤ p"
+        },
+        {
+          "binder": "explicit",
+          "name": "d",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.d",
+          "type": "Fin p → ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "r",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.r",
+          "type": "Fin p → ℤ"
+        }
+      ],
+      "kind": "structure",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table",
+      "type": "Type"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "two_le_q",
+              "type": "2 ≤ F.q"
+            },
+            {
+              "binder": "explicit",
+              "name": "coprime",
+              "type": "F.p.Coprime F.q"
+            },
+            {
+              "binder": "explicit",
+              "name": "nonconst",
+              "type": "∃ (i : Fin F.p) (j : Fin F.p), F.d i ≠ F.d j"
+            },
+            {
+              "binder": "explicit",
+              "name": "cong",
+              "type": "∀ (j : Fin F.p), ↑F.q ^ F.d j * ↑↑j + F.r j ≡ 0 [ZMOD ↑F.p]",
+              "type_typed": "∀ (j : Fin F.p), (↑F.q : ℤ) ^ F.d j * (↑(↑j : ℕ) : ℤ) + F.r j ≡ 0 [ZMOD (↑F.p : ℤ)]"
+            },
+            {
+              "binder": "explicit",
+              "name": "pos",
+              "type": "∀ (n : ℕ) (j : Fin F.p), 0 < n → n % F.p = ↑j → 0 < ↑F.q ^ F.d j * ↑n + F.r j",
+              "type_typed": "∀ (n : ℕ) (j : Fin F.p), 0 < n → n % F.p = (↑j : ℕ) → 0 < (↑F.q : ℤ) ^ F.d j * (↑n : ℤ) + F.r j"
+            }
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.mk",
+          "type": "∀ {F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table},\n  2 ≤ F.q →\n    F.p.Coprime F.q →\n      (∃ (i : Fin F.p) (j : Fin F.p), F.d i ≠ F.d j) →\n        (∀ (j : Fin F.p), ↑F.q ^ F.d j * ↑↑j + F.r j ≡ 0 [ZMOD ↑F.p]) →\n          (∀ (n : ℕ) (j : Fin F.p), 0 < n → n % F.p = ↑j → 0 < ↑F.q ^ F.d j * ↑n + F.r j) → F.Admissible"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "two_le_q",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.two_le_q",
+          "type": "2 ≤ F.q"
+        },
+        {
+          "binder": "explicit",
+          "name": "coprime",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.coprime",
+          "type": "F.p.Coprime F.q"
+        },
+        {
+          "binder": "explicit",
+          "name": "nonconst",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.nonconst",
+          "type": "∃ (i : Fin F.p) (j : Fin F.p), F.d i ≠ F.d j"
+        },
+        {
+          "binder": "explicit",
+          "name": "cong",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.cong",
+          "type": "∀ (j : Fin F.p), ↑F.q ^ F.d j * ↑↑j + F.r j ≡ 0 [ZMOD ↑F.p]",
+          "type_typed": "∀ (j : Fin F.p), (↑F.q : ℤ) ^ F.d j * (↑(↑j : ℕ) : ℤ) + F.r j ≡ 0 [ZMOD (↑F.p : ℤ)]"
+        },
+        {
+          "binder": "explicit",
+          "name": "pos",
+          "projection": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.pos",
+          "type": "∀ (n : ℕ) (j : Fin F.p), 0 < n → n % F.p = ↑j → 0 < ↑F.q ^ F.d j * ↑n + F.r j",
+          "type_typed": "∀ (n : ℕ) (j : Fin F.p), 0 < n → n % F.p = (↑j : ℕ) → 0 < (↑F.q : ℤ) ^ F.d j * (↑n : ℤ) + F.r j"
+        }
+      ],
+      "kind": "structure",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → Prop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℝ → ℝ → ℝ → Prop",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (a b B : ℝ) =>\n  ∃ (c : ℝ) (C : ℝ) (X₀ : ℝ),\n    0 < c ∧\n      0 < C ∧\n        3 ≤ X₀ ∧\n          ∀ (X : ℝ),\n            X₀ ≤ X →\n              ∃ (Ω : Type) (x : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (N : Ω → ℕ) (W : NNReal → Ω → ℝ),\n                MeasureTheory.IsProbabilityMeasure P ∧\n                  ProbabilityTheory.HasLaw N (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X) P ∧\n                    ProbabilityTheory.IsBrownianReal W P ∧\n                      P.real\n                          {ω : Ω |\n                            F.tau (Real.log X ^ B) (N ω) = ⊤ ∨\n                              ∃ t ≤ 1,\n                                Real.log X ^ (1 / 2 - c) <\n                                  |↑(F.tau (max (Real.log X ^ B) (X ^ (1 - ↑t))) (N ω)).toNat - a * ↑t * Real.log X -\n                                      b * √(Real.log X) * W t ω|} ≤\n                        C * Real.log X ^ (-c)",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (a b B : ℝ) =>\n  ∃ (c : ℝ) (C : ℝ) (X₀ : ℝ),\n    0 < c ∧\n      0 < C ∧\n        3 ≤ X₀ ∧\n          ∀ (X : ℝ),\n            X₀ ≤ X →\n              ∃ (Ω : Type) (x : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (N : Ω → ℕ) (W : NNReal → Ω → ℝ),\n                MeasureTheory.IsProbabilityMeasure P ∧\n                  ProbabilityTheory.HasLaw N (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X) P ∧\n                    ProbabilityTheory.IsBrownianReal W P ∧\n                      P.real\n                          {ω : Ω |\n                            F.tau (Real.log X ^ B) (N ω) = ⊤ ∨\n                              ∃ t ≤ 1,\n                                Real.log X ^ (1 / 2 - c) <\n                                  |(↑(F.tau (max (Real.log X ^ B) (X ^ (1 - (↑t : ℝ)))) (N ω)).toNat : ℝ) -\n                                        a * (↑t : ℝ) * Real.log X -\n                                      b * √(Real.log X) * W t ω|} ≤\n                        C * Real.log X ^ (-c)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℝ → ℕ → ℕ → Prop",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (y : ℝ) (i k : ℕ) =>\n  ∀ (Ω : Type) (x : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω)\n    (G : ↑unitInterval → Ω → EuclideanSpace ℝ (Option (Fin k → Fin F.p))),\n    MeasureTheory.IsProbabilityMeasure P →\n      EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov G (F.SigmaCov k) P →\n        ∀ (Φ : BoundedContinuousFunction (UniformFun (↑unitInterval) (EuclideanSpace ℝ (Option (Fin k → Fin F.p)))) ℝ),\n          Filter.Tendsto\n            (fun (X : ℝ) =>\n              ∫ (n : ℕ),\n                Φ\n                  (UniformFun.ofFun fun (t : ↑unitInterval) =>\n                    (√(Real.log X))⁻¹ •\n                      F.Vk k X n\n                        (max y\n                          (X ^\n                            (1 -\n                              ↑t)))) ∂(EquivalenceAbsoluteContinuityDigitErasureBrownian.shell\n                    X)[|F.hit y ⁻¹' {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i}])\n            Filter.atTop (nhds (∫ (ω : Ω), Φ (UniformFun.ofFun fun (t : ↑unitInterval) => G t ω) ∂P))",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (y : ℝ) (i k : ℕ) =>\n  ∀ (Ω : Type) (x : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω)\n    (G : (↑unitInterval : Type) → Ω → EuclideanSpace ℝ (Option (Fin k → Fin F.p))),\n    MeasureTheory.IsProbabilityMeasure P →\n      EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov G (F.SigmaCov k) P →\n        ∀\n          (Φ :\n            BoundedContinuousFunction (UniformFun (↑unitInterval : Type) (EuclideanSpace ℝ (Option (Fin k → Fin F.p))))\n              ℝ),\n          Filter.Tendsto\n            (fun (X : ℝ) =>\n              ∫ (n : ℕ),\n                (Φ : UniformFun (↑unitInterval : Type) (EuclideanSpace ℝ (Option (Fin k → Fin F.p))) → ℝ)\n                  ((UniformFun.ofFun :\n                      ((↑unitInterval : Type) → EuclideanSpace ℝ (Option (Fin k → Fin F.p))) →\n                        UniformFun (↑unitInterval : Type) (EuclideanSpace ℝ (Option (Fin k → Fin F.p))))\n                    fun (t : (↑unitInterval : Type)) =>\n                    (√(Real.log X))⁻¹ •\n                      F.Vk k X n\n                        (max y\n                          (X ^\n                            (1 -\n                              (↑t :\n                                ℝ))))) ∂(EquivalenceAbsoluteContinuityDigitErasureBrownian.shell\n                    X)[|F.hit y ⁻¹' {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i}])\n            Filter.atTop\n            (nhds\n              (∫ (ω : Ω),\n                (Φ : UniformFun (↑unitInterval : Type) (EuclideanSpace ℝ (Option (Fin k → Fin F.p))) → ℝ)\n                  ((UniformFun.ofFun :\n                      ((↑unitInterval : Type) → EuclideanSpace ℝ (Option (Fin k → Fin F.p))) →\n                        UniformFun (↑unitInterval : Type) (EuclideanSpace ℝ (Option (Fin k → Fin F.p))))\n                    fun (t : (↑unitInterval : Type)) => G t ω) ∂P))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Deadline",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table →\n  (ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) → Prop",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  ∃ (A₀ : ℝ) (C : ℝ) (d : ℝ),\n    0 < A₀ ∧\n      0 < C ∧\n        0 < d ∧\n          (∀ (X y : ℝ),\n              3 ≤ X →\n                1 ≤ y →\n                  y ≤ X →\n                    (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X).real\n                        {n : ℕ | F.tau y n = ⊤ ∨ A₀ * Real.log (2 * X) < ↑(F.tau y n).toNat} ≤\n                      C * y ^ (-d)) ∧\n            ∀ (y : ℝ),\n              1 ≤ y → (ν y).real {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery} ≤ C * y ^ (-d)",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  ∃ (A₀ : ℝ) (C : ℝ) (d : ℝ),\n    0 < A₀ ∧\n      0 < C ∧\n        0 < d ∧\n          (∀ (X y : ℝ),\n              3 ≤ X →\n                1 ≤ y →\n                  y ≤ X →\n                    (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X).real\n                        {n : ℕ | F.tau y n = ⊤ ∨ A₀ * Real.log (2 * X) < (↑(F.tau y n).toNat : ℝ)} ≤\n                      C * y ^ (-d)) ∧\n            ∀ (y : ℝ),\n              1 ≤ y → (ν y).real {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery} ≤ C * y ^ (-d)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Gamma",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) → Matrix (Option (Fin k → Fin F.p)) (Option (Fin k → Fin F.p)) ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (o o' : Option (Fin k → Fin F.p)) =>\n  ∑ a ∈ Finset.Icc (-↑k) ↑k, ∫ (I : ℤ → Fin F.p), F.Yvec k 0 I o * F.Yvec k a I o' ∂F.lettersZ",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (o o' : Option (Fin k → Fin F.p)) =>\n  ∑ a ∈ Finset.Icc (-(↑k : ℤ)) (↑k : ℤ), ∫ (I : ℤ → Fin F.p), F.Yvec k 0 I o * F.Yvec k a I o' ∂F.lettersZ"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table →\n  (ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) → Prop",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  (∀ (y : ℝ),\n      1 ≤ y →\n        MeasureTheory.IsProbabilityMeasure (ν y) ∧\n          (ν y) (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entranceSupport y)ᶜ = 0) ∧\n    ∀ (ε : ℝ),\n      0 < ε →\n        ε < 1 →\n          ∃ (c : ℝ) (C : ℝ),\n            0 < c ∧\n              0 < C ∧\n                ∀ (X : ℝ),\n                  3 ≤ X →\n                    ∀ (y : ℝ),\n                      1 ≤ y →\n                        y ≤ X ^ (1 - ε) →\n                          EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup\n                              (MeasureTheory.Measure.map (F.hit y)\n                                (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X))\n                              (ν y) ≤\n                            C * Real.log X ^ (-c)",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  (∀ (y : ℝ),\n      1 ≤ y →\n        MeasureTheory.IsProbabilityMeasure (ν y) ∧\n          (ν y : Set EquivalenceAbsoluteContinuityDigitErasureBrownian.Height → ENNReal)\n              (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entranceSupport y)ᶜ =\n            0) ∧\n    ∀ (ε : ℝ),\n      0 < ε →\n        ε < 1 →\n          ∃ (c : ℝ) (C : ℝ),\n            0 < c ∧\n              0 < C ∧\n                ∀ (X : ℝ),\n                  3 ≤ X →\n                    ∀ (y : ℝ),\n                      1 ≤ y →\n                        y ≤ X ^ (1 - ε) →\n                          EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup\n                              (MeasureTheory.Measure.map (F.hit y)\n                                (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X))\n                              (ν y) ≤\n                            C * Real.log X ^ (-c)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table →\n  ℕ → ℝ → (ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) → Prop",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (B : ℝ)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  ∃ (c : ℝ) (C : ℝ) (X₀ : ℝ),\n    0 < c ∧\n      0 < C ∧\n        3 ≤ X₀ ∧\n          ∀ (X : ℝ),\n            X₀ ≤ X →\n              ∃ (Ω : Type) (x : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (N : Ω → ℕ) (G :\n                ↑unitInterval → Ω → EuclideanSpace ℝ (Option (Fin k → Fin F.p))) (Z :\n                Ω → EquivalenceAbsoluteContinuityDigitErasureBrownian.Height),\n                MeasureTheory.IsProbabilityMeasure P ∧\n                  ProbabilityTheory.HasLaw N (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X) P ∧\n                    EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov G (F.SigmaCov k) P ∧\n                      ProbabilityTheory.HasLaw Z (ν (Real.log X ^ B)) P ∧\n                        ProbabilityTheory.IndepFun Z (fun (ω : Ω) (t : ↑unitInterval) => G t ω) P ∧\n                          P.real\n                              {ω : Ω |\n                                F.tau (Real.log X ^ B) (N ω) = ⊤ ∨\n                                  F.hit (Real.log X ^ B) (N ω) ≠ Z ω ∨\n                                    ∃ (t : ↑unitInterval),\n                                      Real.log X ^ (1 / 2 - c) <\n                                        ‖F.Vk k X (N ω) (max (Real.log X ^ B) (X ^ (1 - ↑t))) -\n                                            √(Real.log X) • G t ω‖} ≤\n                            C * Real.log X ^ (-c)",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (B : ℝ)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  ∃ (c : ℝ) (C : ℝ) (X₀ : ℝ),\n    0 < c ∧\n      0 < C ∧\n        3 ≤ X₀ ∧\n          ∀ (X : ℝ),\n            X₀ ≤ X →\n              ∃ (Ω : Type) (x : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (N : Ω → ℕ) (G :\n                (↑unitInterval : Type) → Ω → EuclideanSpace ℝ (Option (Fin k → Fin F.p))) (Z :\n                Ω → EquivalenceAbsoluteContinuityDigitErasureBrownian.Height),\n                MeasureTheory.IsProbabilityMeasure P ∧\n                  ProbabilityTheory.HasLaw N (EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X) P ∧\n                    EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov G (F.SigmaCov k) P ∧\n                      ProbabilityTheory.HasLaw Z (ν (Real.log X ^ B)) P ∧\n                        ProbabilityTheory.IndepFun Z (fun (ω : Ω) (t : (↑unitInterval : Type)) => G t ω) P ∧\n                          P.real\n                              {ω : Ω |\n                                F.tau (Real.log X ^ B) (N ω) = ⊤ ∨\n                                  F.hit (Real.log X ^ B) (N ω) ≠ Z ω ∨\n                                    ∃ (t : (↑unitInterval : Type)),\n                                      Real.log X ^ (1 / 2 - c) <\n                                        ‖F.Vk k X (N ω) (max (Real.log X ^ B) (X ^ (1 - (↑t : ℝ)))) -\n                                            √(Real.log X) • G t ω‖} ≤\n                            C * Real.log X ^ (-c)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Projective",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table →\n  (ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) → Prop",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table)\n    (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n  ∀ (y z : ℝ),\n    1 ≤ y →\n      y ≤ z →\n        MeasureTheory.Measure.map\n            (fun (o : EquivalenceAbsoluteContinuityDigitErasureBrownian.Height) =>\n              match o with\n              | EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery =>\n                EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery\n              | EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i => F.hit y i)\n            (ν z) =\n          ν y"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.SigmaCov",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) → Matrix (Option (Fin k → Fin F.p)) (Option (Fin k → Fin F.p)) ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) =>\n  Matrix.diagonal (F.scaleD k) * F.Gamma k * (Matrix.diagonal (F.scaleD k)).transpose"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℕ → ℕ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) =>\n  ((↑F.q ^ F.d (F.res n) * ↑n + F.r (F.res n)) / ↑F.p).toNat",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) =>\n  (((↑F.q : ℤ) ^ F.d (F.res n) * (↑n : ℤ) + F.r (F.res n)) / (↑F.p : ℤ)).toNat"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.U",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  ℕ →\n    (ℕ → Fin F.p) →\n      EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q →\n        EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p)\n    (R : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q) =>\n  F.offset n J + ↑F.q ^ F.expSum n J * R",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p)\n    (R : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q) =>\n  F.offset n J + (↑F.q : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q) ^ F.expSum n J * R"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk.eq_1",
+          "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (X : ℝ) (x : ℕ) (y : ℝ),\n  F.Vk k X x y =\n    WithLp.toLp 2 fun (o : Option (Fin k → Fin F.p)) =>\n      match o with\n      | none => (↑(F.tau y x).toNat : ℝ) - Real.log (X / y) / F.v\n      | some w => (↑(F.wordCount k y x w) : ℝ) - ((↑F.p : ℝ) ^ k)⁻¹ * (↑(F.tau y x).toNat : ℝ)"
+        }
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) → ℝ → ℕ → ℝ → EuclideanSpace ℝ (Option (Fin k → Fin F.p))",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (X : ℝ) (x : ℕ) (y : ℝ) =>\n  WithLp.toLp 2 fun (o : Option (Fin k → Fin F.p)) =>\n    match o with\n    | none => ↑(F.tau y x).toNat - Real.log (X / y) / F.v\n    | some w => ↑(F.wordCount k y x w) - (↑F.p ^ k)⁻¹ * ↑(F.tau y x).toNat",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (X : ℝ) (x : ℕ) (y : ℝ) =>\n  WithLp.toLp 2 fun (o : Option (Fin k → Fin F.p)) =>\n    match o with\n    | none => (↑(F.tau y x).toNat : ℝ) - Real.log (X / y) / F.v\n    | some w => (↑(F.wordCount k y x w) : ℝ) - ((↑F.p : ℝ) ^ k)⁻¹ * (↑(F.tau y x).toNat : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) → ℤ → (ℤ → Fin F.p) → Option (Fin k → Fin F.p) → ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (i : ℤ) (I : ℤ → Fin F.p)\n    (x : Option (Fin k → Fin F.p)) =>\n  match x with\n  | none => ↑(F.d (I i)) - F.mu\n  | some w => (if ∀ (l : Fin k), I (i + ↑↑l) = w l then 1 else 0) - (↑F.p ^ k)⁻¹",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (i : ℤ) (I : ℤ → Fin F.p)\n    (x : Option (Fin k → Fin F.p)) =>\n  match x with\n  | none => (↑(F.d (I i)) : ℝ) - F.mu\n  | some w => (if ∀ (l : Fin k), I (i + (↑(↑l : ℕ) : ℤ)) = w l then 1 else 0) - ((↑F.p : ℝ) ^ k)⁻¹"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entranceSupport",
+      "type": "ℝ → Set EquivalenceAbsoluteContinuityDigitErasureBrownian.Height",
+      "value": "fun (y : ℝ) =>\n  {z : EquivalenceAbsoluteContinuityDigitErasureBrownian.Height |\n    z = EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery ∨\n      ∃ (i : ℕ), z = EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i ∧ 1 ≤ i ∧ ↑i ≤ y}",
+      "value_typed": "fun (y : ℝ) =>\n  {z : EquivalenceAbsoluteContinuityDigitErasureBrownian.Height |\n    z = EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery ∨\n      ∃ (i : ℕ), z = EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i ∧ 1 ≤ i ∧ (↑i : ℝ) ≤ y}"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.erasureSpace",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  MeasureTheory.Measure ((ℕ → Fin F.p) × EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q × (ℕ → Fin F.q))",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) =>\n  F.letters.prod\n    ((EquivalenceAbsoluteContinuityDigitErasureBrownian.haar F.q).prod\n      (EquivalenceAbsoluteContinuityDigitErasureBrownian.digitsLaw F.q))"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → ℕ → (ℕ → Fin F.p) → ℕ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p) =>\n  ∑ i ∈ Finset.range n, F.d (J i)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.forwardString",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → ℕ → (ℕ → Fin F.p) → List (Fin F.p)",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p) =>\n  (List.ofFn fun (i : Fin n) => J ↑i).reverse",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p) =>\n  (List.ofFn fun (i : Fin n) => J (↑i : ℕ)).reverse"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hit",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table →\n  ℝ → ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.Height",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (y : ℝ) (x : ℕ) =>\n  if F.tau y x = ⊤ then EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.cemetery\n  else EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height (F.T^[(F.tau y x).toNat] x)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.letters",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → MeasureTheory.Measure (ℕ → Fin F.p)",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) =>\n  MeasureTheory.Measure.infinitePi fun (x : ℕ) => ProbabilityTheory.uniformOn Set.univ"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.lettersZ",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → MeasureTheory.Measure (ℤ → Fin F.p)",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) =>\n  MeasureTheory.Measure.infinitePi fun (x : ℤ) => ProbabilityTheory.uniformOn Set.univ"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.markedLaw",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) →\n    ℝ →\n      ℕ →\n        ℕ →\n          MeasureTheory.Measure\n            (EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks F.p k ×\n              EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q)",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (δ : ℝ) (n m : ℕ) =>\n  MeasureTheory.Measure.map\n    (fun (ω : (ℕ → Fin F.p) × EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q × (ℕ → Fin F.q)) =>\n      (F.marks k δ n m ω.1, F.U n ω.1 ω.2.1))\n    F.erasureSpace"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.markedTV",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℕ → ℝ → ℕ → ℕ → ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (δ : ℝ) (n m : ℕ) =>\n  EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup (F.markedLaw k δ n m) (F.refreshedLaw k δ n m)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.marks",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) → ℝ → ℕ → ℕ → (ℕ → Fin F.p) → EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks F.p k",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (δ : ℝ) (n m : ℕ) (J : ℕ → Fin F.p) =>\n  { expSum := F.expSum n J,\n    counts := EquivalenceAbsoluteContinuityDigitErasureBrownian.listWordCount k (F.forwardString n J),\n    firstK := List.take k (F.forwardString n J), lastK := List.drop (n - k) (F.forwardString n J),\n    pre := List.ofFn fun (i : Fin (min n ⌊δ * ↑m⌋₊)) => J ↑i }",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (δ : ℝ) (n m : ℕ) (J : ℕ → Fin F.p) =>\n  { expSum := F.expSum n J,\n    counts := EquivalenceAbsoluteContinuityDigitErasureBrownian.listWordCount k (F.forwardString n J),\n    firstK := List.take k (F.forwardString n J), lastK := List.drop (n - k) (F.forwardString n J),\n    pre := List.ofFn fun (i : Fin (min n ⌊δ * (↑m : ℝ)⌋₊)) => J (↑i : ℕ) }"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) => (∑ j : Fin F.p, ↑(F.d j)) / ↑F.p",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) => (∑ j : Fin F.p, (↑(F.d j) : ℝ)) / (↑F.p : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q",
+        "Nat.cast : ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  ℕ → (ℕ → Fin F.p) → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p) =>\n  ∑ i ∈ Finset.range n, ↑F.q ^ F.expSum i J * Ring.inverse ↑F.p ^ (i + 1) * ↑(F.r (J i))",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) (J : ℕ → Fin F.p) =>\n  ∑ i ∈ Finset.range n,\n    (↑F.q : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q) ^ F.expSum i J *\n        Ring.inverse (↑F.p : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q) ^ (i + 1) *\n      (↑(F.r (J i)) : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  MeasureTheory.Measure (EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q)",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) => MeasureTheory.Measure.map F.offsetLimit F.letters"
+    },
+    {
+      "equations": [
+        {
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLimit.eq_1",
+          "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (J : ℕ → Fin F.p), F.offsetLimit J = Filter.atTop.limUnder fun (n : ℕ) => F.offset n J"
+        }
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLimit",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (ℕ → Fin F.p) → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (J : ℕ → Fin F.p) =>\n  Filter.atTop.limUnder fun (n : ℕ) => F.offset n J"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.refreshedLaw",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) →\n  (k : ℕ) →\n    ℝ →\n      ℕ →\n        ℕ →\n          MeasureTheory.Measure\n            (EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks F.p k ×\n              EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q)",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (δ : ℝ) (n m : ℕ) =>\n  MeasureTheory.Measure.map\n    (fun (ω : (ℕ → Fin F.p) × EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q × (ℕ → Fin F.q)) =>\n      (F.marks k δ n m ω.1, EquivalenceAbsoluteContinuityDigitErasureBrownian.refresh F.q m (F.U n ω.1 ω.2.1) ω.2.2))\n    F.erasureSpace"
+    },
+    {
+      "equations": [
+        {
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.res.eq_1",
+          "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ), F.res n = ⟨n % F.p, ⋯⟩"
+        }
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.res",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → ℕ → Fin F.p",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (n : ℕ) => ⟨n % F.p, ⋯⟩"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD.eq_1",
+          "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ), F.scaleD k none = Real.log (↑F.q : ℝ) / F.v ^ (3 / 2)"
+        },
+        {
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD.eq_2",
+          "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (w : Fin k → Fin F.p), F.scaleD k (some w) = 1 / √F.v"
+        }
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → (k : ℕ) → Option (Fin k → Fin F.p) → ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (x : Option (Fin k → Fin F.p)) =>\n  match x with\n  | none => Real.log ↑F.q / F.v ^ (3 / 2)\n  | some val => 1 / √F.v",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (x : Option (Fin k → Fin F.p)) =>\n  match x with\n  | none => Real.log (↑F.q : ℝ) / F.v ^ (3 / 2)\n  | some val => 1 / √F.v"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) =>\n  Real.log ↑F.q * √((∑ j : Fin F.p, (↑(F.d j) - F.mu) ^ 2) / ↑F.p)",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) =>\n  Real.log (↑F.q : ℝ) * √((∑ j : Fin F.p, ((↑(F.d j) : ℝ) - F.mu) ^ 2) / (↑F.p : ℝ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.tau",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℝ → ℕ → ℕ∞",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (y : ℝ) (x : ℕ) =>\n  ⨅ (a : ℕ), ⨅ (_ : ↑(F.T^[a] x) ≤ y), ↑a",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (y : ℝ) (x : ℕ) =>\n  ⨅ (a : ℕ), ⨅ (_ : (↑(F.T^[a] x) : ℝ) ≤ y), (↑a : ℕ∞)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.v",
+      "type": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table → ℝ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) => Real.log ↑F.p - F.mu * Real.log ↑F.q",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) => Real.log (↑F.p : ℝ) - F.mu * Real.log (↑F.q : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.wordCount",
+      "type": "(F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) → (k : ℕ) → ℝ → ℕ → (Fin k → Fin F.p) → ℕ",
+      "value": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (y : ℝ) (x : ℕ) (w : Fin k → Fin F.p) =>\n  {a ∈ Finset.range ((F.tau y x).toNat + 1) |\n      a + k ≤ (F.tau y x).toNat ∧ ∀ (i : Fin k), F.res (F.T^[a + ↑i] x) = w i}.card",
+      "value_typed": "fun (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (k : ℕ) (y : ℝ) (x : ℕ) (w : Fin k → Fin F.p) =>\n  {a ∈ Finset.range ((F.tau y x).toNat + 1) |\n      a + k ≤ (F.tau y x).toNat ∧ ∀ (i : Fin k), F.res (F.T^[a + (↑i : ℕ)] x) = w i}.card"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "type": "(q : ℕ) → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q → ℕ → ℕ",
+      "value": "fun (q : ℕ) (x : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (i : ℕ) =>\n  (Quotient.out ((AdicCompletion.eval (Ideal.span {↑q}) ℤ (i + 1)) x) % ↑q ^ (i + 1)).toNat / q ^ i",
+      "value_typed": "fun (q : ℕ) (x : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (i : ℕ) =>\n  (Quotient.out\n          ((AdicCompletion.eval (Ideal.span {(↑q : ℤ)}) ℤ (i + 1) :\n              AdicCompletion (Ideal.span {(↑q : ℤ)}) ℤ → ℤ ⧸ Ideal.span {(↑q : ℤ)} ^ (i + 1) • ⊤)\n            x) %\n        (↑q : ℤ) ^ (i + 1)).toNat /\n    q ^ i"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digitsLaw",
+      "type": "(q : ℕ) → MeasureTheory.Measure (ℕ → Fin q)",
+      "value": "fun (q : ℕ) => MeasureTheory.Measure.infinitePi fun (x : ℕ) => ProbabilityTheory.uniformOn Set.univ"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q"
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits.eq_1",
+          "statement": "∀ (q : ℕ) (a : ℕ → ℕ), EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q a = Filter.atTop.limUnder fun (n : ℕ) => (↑(∑ i ∈ Finset.range n, a i * q ^ i) : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)"
+        }
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits",
+      "type": "(q : ℕ) → (ℕ → ℕ) → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q",
+      "value": "fun (q : ℕ) (a : ℕ → ℕ) => Filter.atTop.limUnder fun (n : ℕ) => ↑(∑ i ∈ Finset.range n, a i * q ^ i)",
+      "value_typed": "fun (q : ℕ) (a : ℕ → ℕ) =>\n  Filter.atTop.limUnder fun (n : ℕ) =>\n    (↑(∑ i ∈ Finset.range n, a i * q ^ i) : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.haar",
+      "type": "(q : ℕ) → MeasureTheory.Measure (EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)",
+      "value": "fun (q : ℕ) =>\n  MeasureTheory.Measure.map\n    (fun (a : ℕ → Fin q) => EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q fun (i : ℕ) => ↑(a i))\n    (EquivalenceAbsoluteContinuityDigitErasureBrownian.digitsLaw q)",
+      "value_typed": "fun (q : ℕ) =>\n  MeasureTheory.Measure.map\n    (fun (a : ℕ → Fin q) => EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q fun (i : ℕ) => (↑(a i) : ℕ))\n    (EquivalenceAbsoluteContinuityDigitErasureBrownian.digitsLaw q)"
+    },
+    {
+      "equations": [
+        {
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic.eq_1",
+          "statement": "∀ (q : ℕ), EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic q = { zero := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_1 q, add := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_3 q, add_assoc := ⋯, zero_add := ⋯, add_zero := ⋯, nsmul := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_8 q, nsmul_zero := ⋯, nsmul_succ := ⋯, add_comm := ⋯, one := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_13 q, mul := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_15 q, mul_assoc := ⋯, one_mul := ⋯, mul_one := ⋯, npow := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_20 q, npow_zero := ⋯, npow_succ := ⋯, zero_mul := ⋯, mul_zero := ⋯, left_distrib := ⋯, right_distrib := ⋯, natCast := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_28 q, natCast_zero := ⋯, natCast_succ := ⋯, neg := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_32 q, sub := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_34 q, zsmul := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_36 q, sub_eq_add_neg := ⋯, zsmul_zero' := ⋯, zsmul_succ' := ⋯, zsmul_neg' := ⋯, neg_add_cancel := ⋯, intCast := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_43 q, intCast_ofNat := ⋯, intCast_negSucc := ⋯, mul_comm := ⋯ }"
+        }
+      ],
+      "kind": "instance",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic",
+      "type": "(q : ℕ) → CommRing (EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)",
+      "value": "fun (q : ℕ) =>\n  { zero := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_1 q,\n    add := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_3 q, add_assoc := ⋯, zero_add := ⋯,\n    add_zero := ⋯, nsmul := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_8 q,\n    nsmul_zero := ⋯, nsmul_succ := ⋯, add_comm := ⋯,\n    one := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_13 q,\n    mul := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_15 q, mul_assoc := ⋯, one_mul := ⋯,\n    mul_one := ⋯, npow := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_20 q, npow_zero := ⋯,\n    npow_succ := ⋯, zero_mul := ⋯, mul_zero := ⋯, left_distrib := ⋯, right_distrib := ⋯,\n    natCast := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_28 q, natCast_zero := ⋯,\n    natCast_succ := ⋯, neg := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_32 q,\n    sub := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_34 q,\n    zsmul := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_36 q, sub_eq_add_neg := ⋯,\n    zsmul_zero' := ⋯, zsmul_succ' := ⋯, zsmul_neg' := ⋯, neg_add_cancel := ⋯,\n    intCast := EquivalenceAbsoluteContinuityDigitErasureBrownian.instCommRingQAdic._aux_43 q, intCast_ofNat := ⋯,\n    intCast_negSucc := ⋯, mul_comm := ⋯ }"
+    },
+    {
+      "kind": "instance",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instMeasurableSpaceHeight",
+      "type": "MeasurableSpace EquivalenceAbsoluteContinuityDigitErasureBrownian.Height",
+      "value": "⊤"
+    },
+    {
+      "kind": "instance",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instMeasurableSpaceMarks",
+      "type": "(p k : ℕ) → MeasurableSpace (EquivalenceAbsoluteContinuityDigitErasureBrownian.Marks p k)",
+      "value": "fun (p k : ℕ) => ⊤"
+    },
+    {
+      "kind": "instance",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instMeasurableSpaceQAdic",
+      "type": "(q : ℕ) → MeasurableSpace (EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)",
+      "value": "fun (q : ℕ) => borel (EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℤ"
+          ],
+          "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instTopologicalSpaceQAdic.eq_1",
+          "statement": "∀ (q : ℕ), EquivalenceAbsoluteContinuityDigitErasureBrownian.instTopologicalSpaceQAdic q = TopologicalSpace.induced (fun (x : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (n : ℕ) => (AdicCompletion.eval (Ideal.span {(↑q : ℤ)}) ℤ n : AdicCompletion (Ideal.span {(↑q : ℤ)}) ℤ → ℤ ⧸ Ideal.span {(↑q : ℤ)} ^ n • ⊤) x) Pi.topologicalSpace"
+        }
+      ],
+      "kind": "instance",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.instTopologicalSpaceQAdic",
+      "type": "(q : ℕ) → TopologicalSpace (EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)",
+      "value": "fun (q : ℕ) =>\n  TopologicalSpace.induced\n    (fun (x : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (n : ℕ) =>\n      (AdicCompletion.eval (Ideal.span {↑q}) ℤ n) x)\n    Pi.topologicalSpace",
+      "value_typed": "fun (q : ℕ) =>\n  TopologicalSpace.induced\n    (fun (x : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (n : ℕ) =>\n      (AdicCompletion.eval (Ideal.span {(↑q : ℤ)}) ℤ n :\n          AdicCompletion (Ideal.span {(↑q : ℤ)}) ℤ → ℤ ⧸ Ideal.span {(↑q : ℤ)} ^ n • ⊤)\n        x)\n    Pi.topologicalSpace"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.listWordCount",
+      "type": "{p : ℕ} → (k : ℕ) → List (Fin p) → (Fin k → Fin p) → ℕ",
+      "value": "fun {p : ℕ} (k : ℕ) (l : List (Fin p)) (w : Fin k → Fin p) =>\n  {a ∈ Finset.range (l.length + 1) | a + k ≤ l.length ∧ ∀ (i : Fin k), l[a + ↑i]? = some (w i)}.card",
+      "value_typed": "fun {p : ℕ} (k : ℕ) (l : List (Fin p)) (w : Fin k → Fin p) =>\n  {a ∈ Finset.range (l.length + 1) | a + k ≤ l.length ∧ ∀ (i : Fin k), l[a + (↑i : ℕ)]? = some (w i)}.card"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.refresh",
+      "type": "(q : ℕ) →\n  ℕ →\n    EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q →\n      (ℕ → Fin q) → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q",
+      "value": "fun (q m : ℕ) (u : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (f : ℕ → Fin q) =>\n  EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q fun (i : ℕ) =>\n    if i < m then EquivalenceAbsoluteContinuityDigitErasureBrownian.digit q u i else ↑(f i)",
+      "value_typed": "fun (q m : ℕ) (u : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q) (f : ℕ → Fin q) =>\n  EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q fun (i : ℕ) =>\n    if i < m then EquivalenceAbsoluteContinuityDigitErasureBrownian.digit q u i else (↑(f i) : ℕ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.shell",
+      "type": "ℝ → MeasureTheory.Measure ℕ",
+      "value": "fun (X : ℝ) => ProbabilityTheory.uniformOn {n : ℕ | X ≤ ↑n ∧ ↑n < 2 * X}",
+      "value_typed": "fun (X : ℝ) => ProbabilityTheory.uniformOn {n : ℕ | X ≤ (↑n : ℝ) ∧ (↑n : ℝ) < 2 * X}"
+    },
+    {
+      "kind": "def",
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup",
+      "type": "{α : Type u_1} → [inst : MeasurableSpace α] → MeasureTheory.Measure α → MeasureTheory.Measure α → ℝ",
+      "value": "fun {α : Type u_1} [MeasurableSpace α] (μ ν : MeasureTheory.Measure α) =>\n  ⨆ (s : { s : Set α // MeasurableSet s }), |μ.real ↑s - ν.real ↑s|",
+      "value_typed": "fun {α : Type u_1} [MeasurableSpace α] (μ ν : MeasureTheory.Measure α) =>\n  ⨆ (s : { s : Set α // MeasurableSet s }), |μ.real (↑s : Set α) - ν.real (↑s : Set α)|"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.mk",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.rec",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.mk",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.rec",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+      "details": [
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+      "details": [
+        "MeasureTheory.integral",
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Deadline",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Gamma",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+      "details": [
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Int"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+      "details": [
+        "Int.toNat",
+        "Int.toNat at HDiv.hDiv"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.marks",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.res",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+      "details": [
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+      "details": [
+        "Real.log",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.tau",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.v",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "details": [
+        "Int.toNat",
+        "Int.toNat at HMod.hMod"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → ∀ (n : ℕ), 0 < n → ↑F.p * ↑(F.T n) = ↑F.q ^ F.d (F.res n) * ↑n + F.r (F.res n) ∧ 0 < F.T n",
+      "statement_sha256": "076720785586106cc6780547b57ccb114221ae57aba83fbfa7f12985d98c6419",
+      "statement_typed": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → ∀ (n : ℕ), 0 < n → (↑F.p : ℤ) * (↑(F.T n) : ℤ) = (↑F.q : ℤ) ^ F.d (F.res n) * (↑n : ℤ) + F.r (F.res n) ∧ 0 < F.T n"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.v → (∀ (B : ℝ), 0 < B → F.ClockCoupling (1 / F.v) (F.sigma / F.v ^ (3 / 2)) B) ∧ ∀ (a b : ℝ), 0 < a → 0 < b → (∀ (B : ℝ), 0 < B → F.ClockCoupling a b B) → a = 1 / F.v ∧ b = F.sigma / F.v ^ (3 / 2)",
+      "statement_sha256": "72ac6e8e4d31137460a55ff8c33245a89d0f741c269bd0eb9ab6da75f0903cbb"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.conditional_path_limit",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.v → (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → ∀ (y : ℝ) (i k : ℕ), 1 ≤ y → 1 ≤ i → ↑i ≤ y → 0 < (ν y) {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i} → 1 ≤ k → F.ConditionalPathLimit y i k",
+      "statement_sha256": "f3e46e0871c4f75e4aa47ef253f235dd6d6cc4163f85e5f6a5db60afe3a784e5",
+      "statement_typed": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.v → (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → ∀ (y : ℝ) (i k : ℕ), 1 ≤ y → 1 ≤ i → (↑i : ℝ) ≤ y → 0 < (ν y : Set EquivalenceAbsoluteContinuityDigitErasureBrownian.Height → ENNReal) {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i} → 1 ≤ k → F.ConditionalPathLimit y i k"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.deadline",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.v → (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → F.Deadline ν",
+      "statement_sha256": "76d7b0cbfb359b258dd0eb8b62318484f229143dccb6c0d0fa92d95d17b26535"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_ne_zero",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → F.v ≠ 0",
+      "statement_sha256": "13f7bcee425b1b627921a3d7991b37313fe2a2f48d7c8d3c7e1416148e94eb4d"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_absolutelyContinuous",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → (0 < F.v ↔ F.offsetLaw.AbsolutelyContinuous (EquivalenceAbsoluteContinuityDigitErasureBrownian.haar F.q))",
+      "statement_sha256": "5d9284f01f1a5b2a5bad92901b104f9f0a556e27125ffdc7328c194c3781798a"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_clock_coupling",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → (0 < F.v ↔ ∃ (a : ℝ) (b : ℝ), 0 < a ∧ 0 < b ∧ ∀ (B : ℝ), 0 < B → F.ClockCoupling a b B)",
+      "statement_sha256": "80a5b092d25dc28cf61d70cdb2a0ed1a6795def03153b672e7a6ec388e9f5af9"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_uniform_erasure",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → (0 < F.v ↔ ∀ (k : ℕ), 1 ≤ k → ∃ (δ : ℝ), 0 < δ ∧ ∀ (A : ℝ), 0 < A → ∃ (C : ℝ), 0 < C ∧ ∀ (n m : ℕ), 1 ≤ n → 1 ≤ m → F.markedTV k δ n m ≤ C * ↑m ^ (-A))",
+      "statement_sha256": "b953f0c2e96c91a723c24a15e948494c2977a7ee251c7824da982331c75a23ca",
+      "statement_typed": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → (0 < F.v ↔ ∀ (k : ℕ), 1 ≤ k → ∃ (δ : ℝ), 0 < δ ∧ ∀ (A : ℝ), 0 < A → ∃ (C : ℝ), 0 < C ∧ ∀ (n m : ℕ), 1 ≤ n → 1 ≤ m → F.markedTV k δ n m ≤ C * (↑m : ℝ) ^ (-A))"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entrance_limit",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.v → (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν ∧ ∀ (ν' : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν' → ∀ (y : ℝ), 1 ≤ y → ν' y = ν y) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → F.Projective ν",
+      "statement_sha256": "2b6da6a8f90e56894dda78f4d10daf8b18048b453b491ac936a460da07884c7a"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum_tendsto_ae",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → ∀ᵐ (J : ℕ → Fin F.p) ∂F.letters, Filter.Tendsto (fun (n : ℕ) => F.expSum n J) Filter.atTop Filter.atTop",
+      "statement_sha256": "d70073a1a87813e85fc15a33202ed83f563467be24fea0a24aba9469076f3921"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q"
+      ],
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto",
+      "statement": "∀ (q : ℕ) (a : ℕ → ℕ), Filter.Tendsto (fun (n : ℕ) => ↑(∑ i ∈ Finset.range n, a i * q ^ i)) Filter.atTop (nhds (EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q a))",
+      "statement_sha256": "12d902e471b664c6da3946b48b174f79df1d30b09b60b8d20f47c8987b660265",
+      "statement_typed": "∀ (q : ℕ) (a : ℕ → ℕ), Filter.Tendsto (fun (n : ℕ) => (↑(∑ i ∈ Finset.range n, a i * q ^ i) : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q)) Filter.atTop (nhds (EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q a))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q"
+      ],
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.isUnit_natCast_p",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → IsUnit ↑F.p",
+      "statement_sha256": "124e918f0c126f712eaa6ccadac41e7f7f6b8c7d77bd48ff54211bea86268873",
+      "statement_typed": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → IsUnit (↑F.p : EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q)"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.joint_coupling",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.v → (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → ∀ (k : ℕ), 1 ≤ k → ∀ (B : ℝ), 0 < B → F.JointCoupling k B ν",
+      "statement_sha256": "64bfddbc8d786f4d77758067449180966235983d43b300e0d85234e496f41439"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu_pos",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.mu",
+      "statement_sha256": "f58a641663b16156aff3c13116eb7999a190bf10eb14b9eb9948d9aa3863ee8c"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw_mutuallySingular_of_drift_neg",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → F.v < 0 → F.offsetLaw.MutuallySingular (EquivalenceAbsoluteContinuityDigitErasureBrownian.haar F.q)",
+      "statement_sha256": "ae3129950e10f6e92a2220e983380d5a4c91f79c44a4b64841cf612b54e714ce"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → ∀ᵐ (J : ℕ → Fin F.p) ∂F.letters, Filter.Tendsto (fun (n : ℕ) => F.offset n J) Filter.atTop (nhds (F.offsetLimit J))",
+      "statement_sha256": "37e82733027506056b046cadea506ea477c3050ffc88b367ef530b639d5c389b"
+    },
+    {
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos",
+      "statement": "∀ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table), F.Admissible → 0 < F.sigma",
+      "statement_sha256": "88e7dddbd88fb05e56e0caa7c26e8f992468ac78f37ace5363971acd6942a076"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+      "statement": "∀ (p q : ℕ) (hp : 2 ≤ p),\n  2 ≤ q →\n    p.Coprime q →\n      ∀ (d : Fin p → ℕ) (r : Fin p → ℤ),\n        (∃ (i : Fin p) (j : Fin p), d i ≠ d j) →\n          (∀ (j : Fin p), ↑q ^ d j * ↑↑j + r j ≡ 0 [ZMOD ↑p]) →\n            (∀ (n : ℕ) (j : Fin p), 0 < n → n % p = ↑j → 0 < ↑q ^ d j * ↑n + r j) →\n              let F := { p := p, q := q, hp := hp, d := d, r := r };\n              F.v ≠ 0 ∧ (0 < F.v ↔ F.offsetLaw.AbsolutelyContinuous (EquivalenceAbsoluteContinuityDigitErasureBrownian.haar q)) ∧ (0 < F.v ↔ ∀ (k : ℕ), 1 ≤ k → ∃ (δ : ℝ), 0 < δ ∧ ∀ (A : ℝ), 0 < A → ∃ (C : ℝ), 0 < C ∧ ∀ (n m : ℕ), 1 ≤ n → 1 ≤ m → F.markedTV k δ n m ≤ C * ↑m ^ (-A)) ∧ (0 < F.v ↔ ∃ (a : ℝ) (b : ℝ), 0 < a ∧ 0 < b ∧ ∀ (B : ℝ), 0 < B → F.ClockCoupling a b B) ∧ (F.v < 0 → F.offsetLaw.MutuallySingular (EquivalenceAbsoluteContinuityDigitErasureBrownian.haar q)) ∧ (0 < F.v → (∀ (a b : ℝ), 0 < a → 0 < b → (∀ (B : ℝ), 0 < B → F.ClockCoupling a b B) → a = 1 / F.v ∧ b = F.sigma / F.v ^ (3 / 2)) ∧ (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν ∧ ∀ (ν' : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν' → ∀ (y : ℝ), 1 ≤ y → ν' y = ν y) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → F.Projective ν ∧ (∀ (k : ℕ), 1 ≤ k → ∀ (B : ℝ), 0 < B → F.JointCoupling k B ν) ∧ F.Deadline ν ∧ ∀ (y : ℝ) (i k : ℕ), 1 ≤ y → 1 ≤ i → ↑i ≤ y → 0 < (ν y) {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i} → 1 ≤ k → F.ConditionalPathLimit y i k)",
+      "statement_sha256": "cb18452205a82a3d1af4d2f2026339c9aa8102fde15053923ee6d82e732bafbe",
+      "statement_typed": "∀ (p q : ℕ) (hp : 2 ≤ p),\n  2 ≤ q →\n    p.Coprime q →\n      ∀ (d : Fin p → ℕ) (r : Fin p → ℤ),\n        (∃ (i : Fin p) (j : Fin p), d i ≠ d j) →\n          (∀ (j : Fin p), (↑q : ℤ) ^ d j * (↑(↑j : ℕ) : ℤ) + r j ≡ 0 [ZMOD (↑p : ℤ)]) →\n            (∀ (n : ℕ) (j : Fin p), 0 < n → n % p = (↑j : ℕ) → 0 < (↑q : ℤ) ^ d j * (↑n : ℤ) + r j) →\n              let F := { p := p, q := q, hp := hp, d := d, r := r };\n              F.v ≠ 0 ∧ (0 < F.v ↔ F.offsetLaw.AbsolutelyContinuous (EquivalenceAbsoluteContinuityDigitErasureBrownian.haar q)) ∧ (0 < F.v ↔ ∀ (k : ℕ), 1 ≤ k → ∃ (δ : ℝ), 0 < δ ∧ ∀ (A : ℝ), 0 < A → ∃ (C : ℝ), 0 < C ∧ ∀ (n m : ℕ), 1 ≤ n → 1 ≤ m → F.markedTV k δ n m ≤ C * (↑m : ℝ) ^ (-A)) ∧ (0 < F.v ↔ ∃ (a : ℝ) (b : ℝ), 0 < a ∧ 0 < b ∧ ∀ (B : ℝ), 0 < B → F.ClockCoupling a b B) ∧ (F.v < 0 → F.offsetLaw.MutuallySingular (EquivalenceAbsoluteContinuityDigitErasureBrownian.haar q)) ∧ (0 < F.v → (∀ (a b : ℝ), 0 < a → 0 < b → (∀ (B : ℝ), 0 < B → F.ClockCoupling a b B) → a = 1 / F.v ∧ b = F.sigma / F.v ^ (3 / 2)) ∧ (∃ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν ∧ ∀ (ν' : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν' → ∀ (y : ℝ), 1 ≤ y → ν' y = ν y) ∧ ∀ (ν : ℝ → MeasureTheory.Measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Height), F.IsEntranceLimit ν → F.Projective ν ∧ (∀ (k : ℕ), 1 ≤ k → ∀ (B : ℝ), 0 < B → F.JointCoupling k B ν) ∧ F.Deadline ν ∧ ∀ (y : ℝ) (i k : ℕ), 1 ≤ y → 1 ≤ i → (↑i : ℝ) ≤ y → 0 < (ν y : Set EquivalenceAbsoluteContinuityDigitErasureBrownian.Height → ENNReal) {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i} → 1 ≤ k → F.ConditionalPathLimit y i k)"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.isUnit_natCast_p",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu_pos",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum_tendsto_ae",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_ne_zero",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_absolutelyContinuous",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_uniform_erasure",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_clock_coupling",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw_mutuallySingular_of_drift_neg",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entrance_limit",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.joint_coupling",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.deadline",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.conditional_path_limit",
+    "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

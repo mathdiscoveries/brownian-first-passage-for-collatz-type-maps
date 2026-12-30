@@ -1,0 +1,438 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "0a8bd0974686552386fd14c033d37546577cd407763bcb50539b75b0bb847470",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 2497,
+    "compared_theorems": 18,
+    "supporting": 2479,
+    "note": "EquivalenceAbsoluteContinuityDigitErasureBrownian/Verify.lean runs #print axioms on 2,497 declarations: the 18 library theorems that prove the statements compared in Challenge.lean and 2,479 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. The is_main field marks 11 claims, C8 to C18, each naming one Lean declaration. They correspond to the 2 main theorems of the companion paper, which counts only these two as its main results: C8 to C12 together make up its theorem on the classification by the drift, C13 to C17 its theorem on positive drift, and C18 states both at once. After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "informal_statement": "Define T on positive integers by T(n) = (q^(d_j)*n + r_j)/p when n = j (mod p) (an integer by the congruence).",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec",
+      "lean_statement_sha256": "076720785586106cc6780547b57ccb114221ae57aba83fbfa7f12985d98c6419",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) and natural number n > 0, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec proves p * T(n) = q^(d(res n)) * n + r(res n) in Int and 0 < T(n) in Nat for EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.T_spec_nonvacuous"
+    },
+    {
+      "id": "C2",
+      "informal_statement": "p is a unit of ℤ_q.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.isUnit_natCast_p",
+      "lean_statement_sha256": "124e918f0c126f712eaa6ccadac41e7f7f6b8c7d77bd48ff54211bea86268873",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.isUnit_natCast_p proves that (F.p: QAdic F.q) is a multiplicative unit in EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "informal_statement": "For every natural number q and every sequence a_0, a_1, ... of natural numbers, the partial sums sum_(i<n) a_i*q^i converge in Z_q, as n tends to infinity, to the element fromDigits q a.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto",
+      "lean_statement_sha256": "12d902e471b664c6da3946b48b174f79df1d30b09b60b8d20f47c8987b660265",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "inapplicable",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every natural number q and every sequence a: Nat -> Nat, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto proves that the partial sums sum_{i<n} a(i) * q^i converge in EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q as n -> infinity to EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q a. Witness coverage is inapplicable because the statement has no Prop hypotheses."
+    },
+    {
+      "id": "C4",
+      "informal_statement": "The mean exponent μ is positive.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu_pos",
+      "lean_statement_sha256": "f58a641663b16156aff3c13116eb7999a190bf10eb14b9eb9948d9aa3863ee8c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu_pos proves 0 < F.mu for EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "informal_statement": "The standard deviation parameter σ is positive.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos",
+      "lean_statement_sha256": "88e7dddbd88fb05e56e0caa7c26e8f992468ac78f37ace5363971acd6942a076",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos proves 0 < F.sigma for EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C6",
+      "informal_statement": "S_n tends to infinity almost surely",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum_tendsto_ae",
+      "lean_statement_sha256": "d70073a1a87813e85fc15a33202ed83f563467be24fea0a24aba9469076f3921",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum_tendsto_ae proves that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum n J diverges to infinity as n -> infinity almost surely under EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.letters.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C7",
+      "informal_statement": "B_infinity = lim B_n exists in Z_q almost surely.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae",
+      "lean_statement_sha256": "37e82733027506056b046cadea506ea477c3050ffc88b367ef530b639d5c389b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae proves that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset n J converges in EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q as n -> infinity to EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLimit J almost surely under EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.letters.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "informal_statement": "The drift v is never 0.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_ne_zero",
+      "lean_statement_sha256": "13f7bcee425b1b627921a3d7991b37313fe2a2f48d7c8d3c7e1416148e94eb4d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_ne_zero proves that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.v F is nonzero.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "informal_statement": "(i) v > 0. (ii) The law of B_infinity on Z_q is absolutely continuous with respect to Haar probability.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_absolutelyContinuous",
+      "lean_statement_sha256": "5d9284f01f1a5b2a5bad92901b104f9f0a556e27125ffdc7328c194c3781798a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_absolutelyContinuous proves 0 < F.v iff EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw F is absolutely continuous with respect to EquivalenceAbsoluteContinuityDigitErasureBrownian.haar F.q.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "informal_statement": "(iii) For every integer k >= 1 there is delta > 0 such that for every A > 0 there is C_A < infinity with TV( Law(M_(n,k,m), U_n) , Law(M_(n,k,m), E_m(U_n)) ) <= C_A * m^(-A) for all integers n, m >= 1.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_uniform_erasure",
+      "lean_statement_sha256": "b953f0c2e96c91a723c24a15e948494c2977a7ee251c7824da982331c75a23ca",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_uniform_erasure proves 0 < F.v iff for every integer k >= 1 there exists delta > 0 such that for every A > 0 there exists C > 0 with EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.markedTV F k delta n m <= C * m^(-A) for all integers n, m >= 1.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C11",
+      "informal_statement": "(iv) There exist a, b > 0 such that for every B > 0 there exist c, C > 0 and X_0 >= 3 such that for every real X >= X_0, a uniform integer N in [X,2X) and a standard Brownian motion W can be coupled so that P( tau_(L^B)(N) = infinity or sup_(0<=t<=1) | tau_(h(t))(N) - a*t*L - b*sqrt(L)*W(t) | > L^(1/2 - c) ) <= C * L^(-c).",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_clock_coupling",
+      "lean_statement_sha256": "80a5b092d25dc28cf61d70cdb2a0ed1a6795def03153b672e7a6ec388e9f5af9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_clock_coupling proves 0 < F.v iff there exist a > 0 and b > 0 such that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling F a b B holds for every B > 0. The strict supremum inequality in the source is set-theoretically identical to the existential over t in [0, 1], and disjoining tau = top ensures finiteness on the good event.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.admissible_nonvacuous"
+    },
+    {
+      "id": "C12",
+      "informal_statement": "If v < 0 the law of B_∞ is singular with respect to Haar measure.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw_mutuallySingular_of_drift_neg",
+      "lean_statement_sha256": "ae3129950e10f6e92a2220e983380d5a4c91f79c44a4b64841cf612b54e714ce",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) with F.v < 0, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw_mutuallySingular_of_drift_neg proves that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw F and EquivalenceAbsoluteContinuityDigitErasureBrownian.haar F.q are mutually singular.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.drift_neg_nonvacuous"
+    },
+    {
+      "id": "C13",
+      "informal_statement": "If v > 0 then necessarily a = 1/v and b = sigma / v^(3/2) in (iv),",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients",
+      "lean_statement_sha256": "72ac6e8e4d31137460a55ff8c33245a89d0f741c269bd0eb9ab6da75f0903cbb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) with 0 < F.v, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients proves both that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling F (1 / F.v) (F.sigma / F.v ^ (3 / 2)) B holds for every B > 0 and that any a > 0, b > 0 satisfying EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling F a b B for all B > 0 must equal 1 / F.v and F.sigma / F.v ^ (3 / 2).",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.drift_pos_nonvacuous"
+    },
+    {
+      "id": "C14",
+      "informal_statement": "(b) there is a unique family of probability measures (nu_y), y >= 1, on {1,...,floor(y)} union {D} such that for every eps in (0,1) there are c_eps, C_eps > 0 with sup over 1 <= y <= X^(1-eps) of TV( Law(H_y(N)), nu_y ) <= C_eps * (log X)^(-c_eps) for every X >= 3; these satisfy (H_y)_* nu_z = nu_y for all 1 <= y <= z;",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entrance_limit",
+      "lean_statement_sha256": "2b6da6a8f90e56894dda78f4d10daf8b18048b453b491ac936a460da07884c7a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) with 0 < F.v, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entrance_limit proves existence and uniqueness on y >= 1 of a family satisfying EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit F, and proves EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Projective F for every such family.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.drift_pos_nonvacuous"
+    },
+    {
+      "id": "C15",
+      "informal_statement": "(a) for every fixed integer k >= 1 and every B > 0 there are c, C > 0 and X_0 >= 3 such that for every X >= X_0 one can couple N, a Brownian motion G of covariance Sigma_k, and a random variable Z with law nu_(L^B) (defined in (b)), with G independent of Z, so that P( tau_(L^B)(N) = infinity or H_(L^B)(N) != Z or sup_(0<=t<=1) || V_k(N, h(t)) - sqrt(L)*G(t) || > L^(1/2 - c) ) <= C * L^(-c);",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.joint_coupling",
+      "lean_statement_sha256": "64bfddbc8d786f4d77758067449180966235983d43b300e0d85234e496f41439",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) with 0 < F.v, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.joint_coupling proves existence of a family satisfying EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit F and proves EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling F k B nu for every such family nu, every k >= 1, and every B > 0.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.drift_pos_nonvacuous"
+    },
+    {
+      "id": "C16",
+      "informal_statement": "(c) there are A_0, C, d > 0 with P( tau_y(N) > A_0 * log(2X) ) <= C * y^(-d) for all X >= 3 and 1 <= y <= X, and nu_y({D}) <= C * y^(-d) for all y >= 1;",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.deadline",
+      "lean_statement_sha256": "76d7b0cbfb359b258dd0eb8b62318484f229143dccb6c0d0fa92d95d17b26535",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) with 0 < F.v, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.deadline proves existence of a family satisfying EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit F and proves EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Deadline F nu for every such family nu, with nonpassage tau = top explicitly disjoined into the deadline tail event.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.drift_pos_nonvacuous"
+    },
+    {
+      "id": "C17",
+      "informal_statement": "(d) for every fixed y >= 1, every i in {1,...,floor(y)} with nu_y({i}) > 0 and every fixed k >= 1, conditionally on H_y(N) = i the process t -> L^(-1/2) * V_k(N, max{y, X^(1-t)}), 0 <= t <= 1, converges in distribution as X -> infinity, in the uniform metric on [0,1], to G.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.conditional_path_limit",
+      "lean_statement_sha256": "f3e46e0871c4f75e4aa47ef253f235dd6d6cc4163f85e5f6a5db60afe3a784e5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim claim in the informal claim ledger: for every admissible table F (EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible) with 0 < F.v, EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.conditional_path_limit proves existence of a family satisfying EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit F and proves EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit F y i k for every such family nu, y >= 1, 1 <= i <= y with positive nu y {EquivalenceAbsoluteContinuityDigitErasureBrownian.Height.height i}, and k >= 1, capturing weak convergence in the uniform metric on [0, 1] to any process satisfying EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.drift_pos_nonvacuous"
+    },
+    {
+      "id": "C18",
+      "informal_statement": "Under the setting above the following four properties are equivalent: (i) v > 0. (ii) The law of B_infinity on Z_q is absolutely continuous with respect to Haar probability. (iii) For every integer k >= 1 there is delta > 0 such that for every A > 0 there is C_A < infinity with TV( Law(M_(n,k,m), U_n) , Law(M_(n,k,m), E_m(U_n)) ) <= C_A * m^(-A) for all integers n, m >= 1. (iv) There exist a, b > 0 such that for every B > 0 there exist c, C > 0 and X_0 >= 3 such that for every real X >= X_0, a uniform integer N in [X,2X) and a standard Brownian motion W can be coupled so that P( tau_(L^B)(N) = infinity or sup_(0<=t<=1) | tau_(h(t))(N) - a*t*L - b*sqrt(L)*W(t) | > L^(1/2 - c) ) <= C * L^(-c). Moreover v = 0 is impossible, and if v < 0 the law of B_infinity is singular with respect to Haar probability. If v > 0 then necessarily a = 1/v and b = sigma / v^(3/2) in (iv), and in addition: (a) for every fixed integer k >= 1 and every B > 0 there are c, C > 0 and X_0 >= 3 such that for every X >= X_0 one can couple N, a Brownian motion G of covariance Sigma_k, and a random variable Z with law nu_(L^B) (defined in (b)), with G independent of Z, so that P( tau_(L^B)(N) = infinity or H_(L^B)(N) != Z or sup_(0<=t<=1) || V_k(N, h(t)) - sqrt(L)*G(t) || > L^(1/2 - c) ) <= C * L^(-c); (b) there is a unique family of probability measures (nu_y), y >= 1, on {1,...,floor(y)} union {D} such that for every eps in (0,1) there are c_eps, C_eps > 0 with sup over 1 <= y <= X^(1-eps) of TV( Law(H_y(N)), nu_y ) <= C_eps * (log X)^(-c_eps) for every X >= 3; these satisfy (H_y)_* nu_z = nu_y for all 1 <= y <= z; (c) there are A_0, C, d > 0 with P( tau_y(N) > A_0 * log(2X) ) <= C * y^(-d) for all X >= 3 and 1 <= y <= X, and nu_y({D}) <= C * y^(-d) for all y >= 1; (d) for every fixed y >= 1, every i in {1,...,floor(y)} with nu_y({i}) > 0 and every fixed k >= 1, conditionally on H_y(N) = i the process t -> L^(-1/2) * V_k(N, max{y, X^(1-t)}), 0 <= t <= 1, converges in distribution as X -> infinity, in the uniform metric on [0,1], to G.",
+      "lean_theorem": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+      "lean_statement_sha256": "cb18452205a82a3d1af4d2f2026339c9aa8102fde15053923ee6d82e732bafbe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "Matches the verbatim combined theorem in the informal claim ledger: EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification takes the raw setting binders p, q, d, r with coprimality, nonconstancy, congruence, and positivity hypotheses, and simultaneously proves v != 0, the equivalences (i) <-> (ii), (i) <-> (iii), (i) <-> (iv), singularity when v < 0, and for v > 0 uniqueness of a = 1 / v and b = sigma / v ^ (3 / 2) (existence follows from (i) <-> (iv) and uniqueness), existence, uniqueness on y >= 1, and projectivity of the entrance family, together with parts (a), (c), and (d).",
+      "nonvacuous_witness": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Sanity.branchPowerClassification_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.mk",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov requires IsGaussianProcess G P, so every coordinate G t omega i is square-integrable under P and the Bochner integrals for mean and covariance are genuinely integrable rather than defaulting to zero."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.rec",
+      "kind": "junk_value_api",
+      "justification": "Benign: recursor for EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov; as for the constructor, IsGaussianProcess G P guarantees integrability of every coordinate and pairwise product in the mean and covariance fields."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.mk",
+      "kind": "modulo_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table carries hp : 2 <= p, so the Nat modulus F.p in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible is strictly positive."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.rec",
+      "kind": "modulo_operator",
+      "justification": "Benign: recursor for EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible; EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp guarantees F.p >= 2 > 0 in the Nat modulo operation."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+      "kind": "division_operator",
+      "justification": "Benign: the only real division in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling is (1 : Real) / 2 in the exponent, with nonzero constant denominator 2."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling enforces 3 <= X0 <= X, so Real.log X > 1 > 0 and Real.sqrt (Real.log X) > 0, keeping Real.log and Real.sqrt strictly inside their positive domain."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: the subtractions in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling occur in Real, not Nat, so no Nat truncation occurs."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit takes a limit as X -> atTop in Real, so eventually X >= 3, Real.log X > 1, and Real.sqrt (Real.log X) > 0, making the real inverse nonzero and well defined."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+      "kind": "junk_value_api",
+      "justification": "Benign: in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit, X -> atTop keeps Real.log X > 1 and Real.sqrt (Real.log X) > 0; the left Bochner integral is over the finitely supported measure EquivalenceAbsoluteContinuityDigitErasureBrownian.shell X conditioned on a hit event for bounded Phi, and the right Bochner integral is integrable by EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.decoded_law."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: the subtraction 1 - (t : Real) in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit is in Real, not Nat, so no Nat truncation occurs."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Deadline",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Deadline requires 3 <= X, so 2 * X >= 6 > 1 and Real.log (2 * X) > 0."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Gamma",
+      "kind": "junk_value_api",
+      "justification": "Benign: in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Gamma, each integrand is a product of values of EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec depending on finitely many Fin F.p coordinates, hence bounded, measurable, and integrable on the probability measure EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.lettersZ."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit requires 3 <= X, so Real.log X > 1 > 0."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+      "kind": "division_operator",
+      "justification": "Benign: the real division in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling is (1 : Real) / 2 in the exponent, with nonzero constant denominator 2."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling requires 3 <= X0 <= X, so Real.log X > 1 > 0 and Real.sqrt (Real.log X) > 0."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: the subtractions in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling are in Real, not Nat, so no Nat truncation occurs."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp ensures F.p >= 2 > 0, and EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec proves that the integer division in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T is exact on every n > 0 for an admissible table."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec proves that the integer quotient in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T is strictly positive on every n > 0 for an admissible table, so Int.toNat never clamps a negative value."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk divides by y, F.v, and (F.p : Real)^k; EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp gives F.p >= 2, and every compared theorem invoking EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk assumes 0 < F.v and evaluates it at positive barriers y >= 1 or max (Real.log X ^ B) (X ^ (1 - t)) > 0."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+      "kind": "junk_value_api",
+      "justification": "Benign: in every compared theorem invoking EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk, X >= 3 (or X -> atTop) and y > 0, so X / y > 0 and Real.log (X / y) is evaluated strictly in its positive domain."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: all subtractions in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk are in Real, not Nat, so no Nat truncation occurs."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp ensures F.p >= 2, so (F.p : Real)^k >= 1 > 0 and its inverse in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec never divides by zero."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: the subtractions in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec are in Real, not Nat, so no Nat truncation occurs."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients takes the explicit hypothesis 0 < F.v, so both F.v and F.v ^ (3 / 2) are strictly positive."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.marks",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign and intentional: in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.marks, (F.forwardString n J).length = n, so Nat truncation n - k = 0 when n < k makes drop (n - k) return the whole string, matching the source specification for the last k symbols when the string is shorter than k."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp guarantees F.p >= 2 > 0, so division by F.p in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu never divides by zero."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLimit",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae proves that EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset n J converges almost surely in the Hausdorff space EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic F.q to EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLimit J, justifying limUnder."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.res",
+      "kind": "modulo_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp guarantees F.p >= 2 > 0 for the Nat modulus in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.res."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+      "kind": "division_operator",
+      "justification": "Benign: every compared theorem whose statement mentions EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD (through EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.SigmaCov) assumes 0 < F.v, so both F.v ^ (3 / 2) and Real.sqrt F.v are strictly positive."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+      "kind": "junk_value_api",
+      "justification": "Benign: every compared theorem invoking EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD assumes EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible (giving F.q >= 2, hence Real.log F.q > 0) and 0 < F.v (giving Real.sqrt F.v > 0)."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+      "kind": "division_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.hp guarantees F.p >= 2 > 0 in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+      "kind": "junk_value_api",
+      "justification": "Benign: under EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible, F.q >= 2 gives Real.log F.q > 0, and the radicand in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma is an average of squares (strictly positive by EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos)."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.tau",
+      "kind": "junk_value_api",
+      "justification": "Benign: in ENat, iInf over an empty index set is top (infinity), matching the convention inf empty = infinity; verified by EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.tau_eq_coe and EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.tau_eq_top."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.v",
+      "kind": "junk_value_api",
+      "justification": "Benign: under EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible, F.p >= 2 and F.q >= 2, so both Real.log F.p and Real.log F.q in EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.v are evaluated on numbers >= 2."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+      "kind": "division_operator",
+      "justification": "Benign: the divisions 1 / F.v and F.sigma / F.v ^ (3 / 2) in EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification sit directly under the hypothesis 0 < F.v."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+      "kind": "modulo_operator",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification takes hp : 2 <= p, so the Nat modulus p is strictly positive."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "kind": "division_operator",
+      "justification": "Benign: in every compared theorem using EquivalenceAbsoluteContinuityDigitErasureBrownian.digit (via EquivalenceAbsoluteContinuityDigitErasureBrownian.refresh), EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible ensures q >= 2, so q ^ i > 0; exact digit extraction is proved in EquivalenceAbsoluteContinuityDigitErasureBrownian.digit_fromDigits."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "kind": "modulo_operator",
+      "justification": "Benign: under q >= 2, (q : Int) ^ (i + 1) > 0, so Int.emod in EquivalenceAbsoluteContinuityDigitErasureBrownian.digit returns the unique Euclidean remainder in [0, q^(i+1))."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+      "kind": "nat_truncating_sub",
+      "justification": "Benign: under q >= 2, the Euclidean remainder modulo (q : Int) ^ (i + 1) in EquivalenceAbsoluteContinuityDigitErasureBrownian.digit is nonnegative, so Int.toNat performs an exact conversion."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits",
+      "kind": "junk_value_api",
+      "justification": "Benign: EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto proves unconditionally for every q and a that the partial sums converge in EquivalenceAbsoluteContinuityDigitErasureBrownian.QAdic q to EquivalenceAbsoluteContinuityDigitErasureBrownian.fromDigits q a, justifying limUnder."
+    },
+    {
+      "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup",
+      "kind": "junk_value_api",
+      "justification": "Benign: in EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup, the set of measurable events is nonempty and the absolute differences are bounded above by 1 for probability measures, verified by EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup_bddAbove and EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup_le_one."
+    }
+  ],
+  "shipped_source_files": 420
+}

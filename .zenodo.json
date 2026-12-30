@@ -1,0 +1,300 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Brownian first passage for Collatz-type maps",
+  "description": "Lean 4 formalization for Collatz-type maps with branches (q^(d_j) n + r_j)/p, coprime p, q ≥ 2 and non-constant nonnegative integer exponents, with integer offsets giving positive integral images on each positive residue-class input. The theorem states that the drift v = log p − μ log q is never 0 and that v > 0 holds exactly when the q-adic offset series has an absolutely continuous law, when joint marked digit erasure has uniform total-variation error of every polynomial order, and when first-passage times admit the quantitative Brownian coupling of (iv) for every positive floor exponent. The library proves all 18 compared statements, including singularity for negative drift. For positive drift it couples the clock and overlapping word counts with a Brownian motion independent of a limiting landing variable at the moving floor. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Collatz-type maps",
+    "q-adic integers",
+    "Brownian motion",
+    "math.NT",
+    "math.PR",
+    "MSC 2020: 11B83",
+    "MSC 2020: 60F17",
+    "MSC 2020: 60J65"
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems.",
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25798824",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/brownian-first-passage-for-collatz-type-maps",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1070/IM2000v064n06ABEH000314",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1070/IM1998v062n04ABEH000190",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1070/SM1994v078n02ABEH003477",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1070/SM1999v190n03ABEH000394",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02308541",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01210422",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4007/annals.2006.163.969",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1215/ijm/1255631807",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2308012",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01393823",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/crll.1993.442.19",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4064/aa-43-2-167-175",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4064/aa-45-1-29-42",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2511.20118",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0910.1944",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1909.03562",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2111.06170",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.33018",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.39424",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0502200",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0601622",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1017/CBO9780511565977",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-3-642-62035-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-1-4613-0041-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21958072",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23268832",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23269488",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23652463",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22986671",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22986678",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22525724",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21499244",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25102050",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25507172",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/00029890.1985.11971528",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/01621459.1963.10500830",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/aoms/1177700153",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1901.06544",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1017/9781108231596",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1505.04525",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.25642918",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2303.07785",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2307.07375",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://github.com/RemyDegenne/brownian-motion",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/RemyDegenne/kolmogorov_extension4",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/jcobosmeta/lean-matveev-theorem",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.mathnet.ru/eng/im314",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/teorth/IEANTN",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/leanprover/lean-eval",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/TauCetiProject/TauCetiRoadmap",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://books.google.com/books/about/Processus_stochastiques_et_mouvement_bro.html?id=3xXvAAAAMAAJ",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://zbmath.org/1243.60002",
+      "relation": "references",
+      "resource_type": "publication-book"
+    }
+  ]
+}

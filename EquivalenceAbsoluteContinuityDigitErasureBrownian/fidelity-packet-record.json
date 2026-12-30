@@ -1,0 +1,325 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "06a0cfd2b326f802c8d104c626387d2152a06d67abd2ae487dae3f38aad6ed1d",
+    "lake-manifest.json": "54e8a0df036f9d1a93bb430feb684039683ce963a74ecf4b653c6bb365e8f20e",
+    "lakefile.toml": "f8afc25172ff30366af41a3bc590fa19415b43fe8c149f027aa5ba7d4c8d4630",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "9118d7ddb988b49bc03af656b87b9d5bc582c27850a9d3c10ba5c90ed589951a",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.mk",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.IsBrownianCov.rec",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.mk",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Admissible.rec",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ClockCoupling",
+        "details": [
+          "Real.log",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.ConditionalPathLimit",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.log",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Deadline",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Gamma",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.IsEntranceLimit",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.JointCoupling",
+        "details": [
+          "Real.log",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HDiv.hDiv"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Vk",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.Yvec",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.marks",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.res",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.scaleD",
+        "details": [
+          "Real.log",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma",
+        "details": [
+          "Real.log",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.tau",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.v",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.digit",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HMod.hMod"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "EquivalenceAbsoluteContinuityDigitErasureBrownian.tvSup",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (n : ℕ) (_ : 0 < n), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (_ : 0 < F.v), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.conditional_path_limit": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (_ : 0 < F.v), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.deadline": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (_ : 0 < F.v), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_ne_zero": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_absolutelyContinuous": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_clock_coupling": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_uniform_erasure": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entrance_limit": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (_ : 0 < F.v), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum_tendsto_ae": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto": "∃ (q : ℕ) (a : ℕ → ℕ), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.isUnit_natCast_p": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.joint_coupling": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (_ : 0 < F.v), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu_pos": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw_mutuallySingular_of_drift_neg": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible) (_ : F.v < 0), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos": "∃ (F : EquivalenceAbsoluteContinuityDigitErasureBrownian.Table) (_ : F.Admissible), True",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification": "∃ (p : ℕ) (q : ℕ) (_ : 2 ≤ p) (_ : 2 ≤ q) (_ : p.Coprime q) (d : Fin p → ℕ) (r : Fin p → ℤ) (_ : ∃ (i : Fin p) (j : Fin p), d i ≠ d j) (_ : ∀ (j : Fin p), ↑q ^ d j * ↑↑j + r j ≡ 0 [ZMOD ↑p]) (_ : ∀ (n : ℕ) (j : Fin p), 0 < n → n % p = ↑j → 0 < ↑q ^ d j * ↑n + r j), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.T_spec": "076720785586106cc6780547b57ccb114221ae57aba83fbfa7f12985d98c6419",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.clock_coefficients": "72ac6e8e4d31137460a55ff8c33245a89d0f741c269bd0eb9ab6da75f0903cbb",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.conditional_path_limit": "f3e46e0871c4f75e4aa47ef253f235dd6d6cc4163f85e5f6a5db60afe3a784e5",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.deadline": "76d7b0cbfb359b258dd0eb8b62318484f229143dccb6c0d0fa92d95d17b26535",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_ne_zero": "13f7bcee425b1b627921a3d7991b37313fe2a2f48d7c8d3c7e1416148e94eb4d",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_absolutelyContinuous": "5d9284f01f1a5b2a5bad92901b104f9f0a556e27125ffdc7328c194c3781798a",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_clock_coupling": "80a5b092d25dc28cf61d70cdb2a0ed1a6795def03153b672e7a6ec388e9f5af9",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.drift_pos_iff_uniform_erasure": "b953f0c2e96c91a723c24a15e948494c2977a7ee251c7824da982331c75a23ca",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.entrance_limit": "2b6da6a8f90e56894dda78f4d10daf8b18048b453b491ac936a460da07884c7a",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.expSum_tendsto_ae": "d70073a1a87813e85fc15a33202ed83f563467be24fea0a24aba9469076f3921",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.fromDigits_tendsto": "12d902e471b664c6da3946b48b174f79df1d30b09b60b8d20f47c8987b660265",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.isUnit_natCast_p": "124e918f0c126f712eaa6ccadac41e7f7f6b8c7d77bd48ff54211bea86268873",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.joint_coupling": "64bfddbc8d786f4d77758067449180966235983d43b300e0d85234e496f41439",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.mu_pos": "f58a641663b16156aff3c13116eb7999a190bf10eb14b9eb9948d9aa3863ee8c",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offsetLaw_mutuallySingular_of_drift_neg": "ae3129950e10f6e92a2220e983380d5a4c91f79c44a4b64841cf612b54e714ce",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.offset_tendsto_ae": "37e82733027506056b046cadea506ea477c3050ffc88b367ef530b639d5c389b",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.Table.sigma_pos": "88e7dddbd88fb05e56e0caa7c26e8f992468ac78f37ace5363971acd6942a076",
+      "EquivalenceAbsoluteContinuityDigitErasureBrownian.branchPowerClassification": "cb18452205a82a3d1af4d2f2026339c9aa8102fde15053923ee6d82e732bafbe"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "EquivalenceAbsoluteContinuityDigitErasureBrownian"
+}
