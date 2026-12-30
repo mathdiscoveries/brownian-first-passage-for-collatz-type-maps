@@ -1,0 +1,472 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "collatz is a table",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "five is a table",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Collatz drift is log(4/3)/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Collatz sigma is log(3)/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "5x+1 drift is negative",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "every start passes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "variance within 15 per cent of the prediction",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "no start misses the cap",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "landing laws close",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "clockshell",
+      "note": "input_param: the shell [X, 2X) of the clock count",
+      "raw": "100000"
+    },
+    {
+      "key": "driftstarts",
+      "note": "input_param: number of drift starts",
+      "raw": "400"
+    },
+    {
+      "key": "driftsteps",
+      "note": "input_param: steps of the drift experiment",
+      "raw": "60"
+    },
+    {
+      "key": "driftx",
+      "note": "input_param: the shell of the drift starts",
+      "raw": "1000000"
+    },
+    {
+      "key": "fivecap",
+      "note": "input_param: step cap of the 5x+1 count",
+      "raw": "200"
+    },
+    {
+      "key": "landheight",
+      "note": "input_param: the fixed height of the landing law",
+      "raw": "100"
+    },
+    {
+      "key": "pathlast",
+      "note": "input_param: last index of the levels",
+      "raw": "180"
+    },
+    {
+      "key": "pathmesh",
+      "note": "input_param: mesh of the levels t = i/mesh",
+      "raw": "200"
+    },
+    {
+      "key": "paths",
+      "note": "input_param: number of sampled clock paths",
+      "raw": "8"
+    },
+    {
+      "key": "pathx",
+      "note": "input_param: the shell of the sampled clock paths",
+      "raw": "10000000000000000000000000000000000000000"
+    },
+    {
+      "key": "samplesize",
+      "note": "input_param: number of sampled passage times",
+      "raw": "20000"
+    },
+    {
+      "key": "samplex",
+      "note": "input_param: the shell of the sampled passage times",
+      "raw": "1000000000000"
+    },
+    {
+      "key": "seed",
+      "note": "input_param: seed of the random starts",
+      "raw": "20261229"
+    },
+    {
+      "key": "viewhigh",
+      "note": "input_param: right end of the histogram",
+      "raw": "24"
+    },
+    {
+      "key": "viewlow",
+      "note": "input_param: left end of the histogram",
+      "raw": "-14"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "clockdiff": {
+      "auxiliary": false,
+      "key": "clockdiff",
+      "note": "",
+      "ratio": null,
+      "raw": "3.5",
+      "tex": "3.5",
+      "word": null
+    },
+    "clockmean": {
+      "auxiliary": false,
+      "key": "clockmean",
+      "note": "",
+      "ratio": null,
+      "raw": "43.5",
+      "tex": "43.5",
+      "word": null
+    },
+    "clockpred": {
+      "auxiliary": false,
+      "key": "clockpred",
+      "note": "",
+      "ratio": null,
+      "raw": "40.0",
+      "tex": "40.0",
+      "word": null
+    },
+    "clockshell": {
+      "auxiliary": false,
+      "key": "clockshell",
+      "note": "input_param: the shell [X, 2X) of the clock count",
+      "ratio": null,
+      "raw": "100000",
+      "tex": "10^{5}",
+      "word": "one hundred thousand"
+    },
+    "clockskew": {
+      "auxiliary": false,
+      "key": "clockskew",
+      "note": "",
+      "ratio": null,
+      "raw": "1.45",
+      "tex": "1.45",
+      "word": null
+    },
+    "clockvar": {
+      "auxiliary": false,
+      "key": "clockvar",
+      "note": "",
+      "ratio": null,
+      "raw": "537",
+      "tex": "537",
+      "word": "five hundred thirty-seven"
+    },
+    "clockvarpred": {
+      "auxiliary": false,
+      "key": "clockvarpred",
+      "note": "",
+      "ratio": null,
+      "raw": "584",
+      "tex": "584",
+      "word": "five hundred eighty-four"
+    },
+    "collatza": {
+      "auxiliary": false,
+      "key": "collatza",
+      "note": "",
+      "ratio": null,
+      "raw": "6.952",
+      "tex": "6.952",
+      "word": null
+    },
+    "collatzb": {
+      "auxiliary": false,
+      "key": "collatzb",
+      "note": "",
+      "ratio": null,
+      "raw": "10.07",
+      "tex": "10.07",
+      "word": null
+    },
+    "collatzv": {
+      "auxiliary": false,
+      "key": "collatzv",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1438",
+      "tex": "0.1438",
+      "word": null
+    },
+    "driftfive": {
+      "auxiliary": false,
+      "key": "driftfive",
+      "note": "",
+      "ratio": null,
+      "raw": "6.43",
+      "tex": "6.43",
+      "word": null
+    },
+    "driftfivepred": {
+      "auxiliary": false,
+      "key": "driftfivepred",
+      "note": "",
+      "ratio": null,
+      "raw": "6.69",
+      "tex": "6.69",
+      "word": null
+    },
+    "driftstarts": {
+      "auxiliary": false,
+      "key": "driftstarts",
+      "note": "input_param: number of drift starts",
+      "ratio": null,
+      "raw": "400",
+      "tex": "400",
+      "word": "four hundred"
+    },
+    "driftsteps": {
+      "auxiliary": false,
+      "key": "driftsteps",
+      "note": "input_param: steps of the drift experiment",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "driftthree": {
+      "auxiliary": false,
+      "key": "driftthree",
+      "note": "",
+      "ratio": null,
+      "raw": "-8.31",
+      "tex": "-8.31",
+      "word": null
+    },
+    "driftthreepred": {
+      "auxiliary": false,
+      "key": "driftthreepred",
+      "note": "",
+      "ratio": null,
+      "raw": "-8.63",
+      "tex": "-8.63",
+      "word": null
+    },
+    "driftx": {
+      "auxiliary": false,
+      "key": "driftx",
+      "note": "input_param: the shell of the drift starts",
+      "ratio": null,
+      "raw": "1000000",
+      "tex": "10^{6}",
+      "word": null
+    },
+    "fivecap": {
+      "auxiliary": false,
+      "key": "fivecap",
+      "note": "input_param: step cap of the 5x+1 count",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "fiveshare": {
+      "auxiliary": false,
+      "key": "fiveshare",
+      "note": "",
+      "ratio": null,
+      "raw": "15.1",
+      "tex": "15.1",
+      "word": null
+    },
+    "fivev": {
+      "auxiliary": false,
+      "key": "fivev",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.1116",
+      "tex": "-0.1116",
+      "word": null
+    },
+    "landheight": {
+      "auxiliary": false,
+      "key": "landheight",
+      "note": "input_param: the fixed height of the landing law",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "landtv": {
+      "auxiliary": false,
+      "key": "landtv",
+      "note": "",
+      "ratio": null,
+      "raw": "0.0182",
+      "tex": "0.0182",
+      "word": null
+    },
+    "pathlast": {
+      "auxiliary": false,
+      "key": "pathlast",
+      "note": "input_param: last index of the levels",
+      "ratio": null,
+      "raw": "180",
+      "tex": "180",
+      "word": "one hundred eighty"
+    },
+    "pathmesh": {
+      "auxiliary": false,
+      "key": "pathmesh",
+      "note": "input_param: mesh of the levels t = i/mesh",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "pathoutside": {
+      "auxiliary": false,
+      "key": "pathoutside",
+      "note": "",
+      "ratio": null,
+      "raw": "1.7",
+      "tex": "1.7",
+      "word": null
+    },
+    "paths": {
+      "auxiliary": false,
+      "key": "paths",
+      "note": "input_param: number of sampled clock paths",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "pathx": {
+      "auxiliary": false,
+      "key": "pathx",
+      "note": "input_param: the shell of the sampled clock paths",
+      "ratio": null,
+      "raw": "10000000000000000000000000000000000000000",
+      "tex": "10^{40}",
+      "word": null
+    },
+    "samplemean": {
+      "auxiliary": false,
+      "key": "samplemean",
+      "note": "",
+      "ratio": null,
+      "raw": "101.0",
+      "tex": "101.0",
+      "word": null
+    },
+    "samplepred": {
+      "auxiliary": false,
+      "key": "samplepred",
+      "note": "",
+      "ratio": null,
+      "raw": "96.0",
+      "tex": "96.0",
+      "word": null
+    },
+    "samplesize": {
+      "auxiliary": false,
+      "key": "samplesize",
+      "note": "input_param: number of sampled passage times",
+      "ratio": null,
+      "raw": "20000",
+      "tex": "20000",
+      "word": "twenty thousand"
+    },
+    "sampleskew": {
+      "auxiliary": false,
+      "key": "sampleskew",
+      "note": "",
+      "ratio": null,
+      "raw": "1.13",
+      "tex": "1.13",
+      "word": null
+    },
+    "sampleunseen": {
+      "auxiliary": false,
+      "key": "sampleunseen",
+      "note": "",
+      "ratio": null,
+      "raw": "0.9",
+      "tex": "0.9",
+      "word": null
+    },
+    "samplevar": {
+      "auxiliary": false,
+      "key": "samplevar",
+      "note": "",
+      "ratio": null,
+      "raw": "1461",
+      "tex": "1461",
+      "word": "one thousand four hundred sixty-one"
+    },
+    "samplevarpred": {
+      "auxiliary": false,
+      "key": "samplevarpred",
+      "note": "",
+      "ratio": null,
+      "raw": "1401",
+      "tex": "1401",
+      "word": "one thousand four hundred one"
+    },
+    "samplex": {
+      "auxiliary": false,
+      "key": "samplex",
+      "note": "input_param: the shell of the sampled passage times",
+      "ratio": null,
+      "raw": "1000000000000",
+      "tex": "10^{12}",
+      "word": null
+    },
+    "seed": {
+      "auxiliary": false,
+      "key": "seed",
+      "note": "input_param: seed of the random starts",
+      "ratio": null,
+      "raw": "20261229",
+      "tex": "20261229",
+      "word": null
+    },
+    "viewhigh": {
+      "auxiliary": false,
+      "key": "viewhigh",
+      "note": "input_param: right end of the histogram",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "viewlow": {
+      "auxiliary": false,
+      "key": "viewlow",
+      "note": "input_param: left end of the histogram",
+      "ratio": null,
+      "raw": "-14",
+      "tex": "-14",
+      "word": "minus fourteen"
+    }
+  }
+}
